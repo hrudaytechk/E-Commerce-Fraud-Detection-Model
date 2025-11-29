@@ -1,0 +1,1001 @@
+Transaction ID,Timestamp,Customer ID,Product ID,Product Name,Product Category,Transaction Amount,Payment Method,Shipping Address,Fraudulent
+1,2024-01-01 00:00:00,1103,1,Product_1,Electronics,54.77,Bank Transfer,Address_1,0
+2,2024-01-01 08:46:08,1436,2,Product_2,Clothing,36.1,Bank Transfer,Address_2,0
+3,2024-01-01 17:32:15,1861,3,Product_3,Electronics,382.7,PayPal,Address_3,0
+4,2024-01-02 02:18:23,1271,4,Product_4,Clothing,812.45,PayPal,Address_4,0
+5,2024-01-02 11:04:30,1107,5,Product_5,Books,987.4,Credit Card,Address_5,0
+6,2024-01-02 19:50:38,1072,6,Product_6,Electronics,158.91,Bank Transfer,Address_6,1
+7,2024-01-03 04:36:45,1701,7,Product_7,Electronics,598.19,PayPal,Address_7,0
+8,2024-01-03 13:22:53,1021,8,Product_8,Books,387.08,PayPal,Address_8,1
+9,2024-01-03 22:09:01,1615,9,Product_9,Books,970.22,PayPal,Address_9,0
+10,2024-01-04 06:55:08,1122,10,Product_10,Appliances,843.7,Bank Transfer,Address_10,0
+11,2024-01-04 15:41:16,1467,11,Product_11,Clothing,839.95,PayPal,Address_11,0
+12,2024-01-05 00:27:23,1215,12,Product_12,Clothing,474.01,Credit Card,Address_12,0
+13,2024-01-05 09:13:31,1331,13,Product_13,Electronics,420.67,Credit Card,Address_13,0
+14,2024-01-05 17:59:38,1459,14,Product_14,Electronics,280.67,Bank Transfer,Address_14,0
+15,2024-01-06 02:45:46,1088,15,Product_15,Electronics,65.81,Credit Card,Address_15,0
+16,2024-01-06 11:31:54,1373,16,Product_16,Appliances,866.08,PayPal,Address_16,0
+17,2024-01-06 20:18:01,1100,17,Product_17,Books,814.77,Credit Card,Address_17,0
+18,2024-01-07 05:04:09,1872,18,Product_18,Electronics,999.72,Bank Transfer,Address_18,0
+19,2024-01-07 13:50:16,1664,19,Product_19,Appliances,996.67,PayPal,Address_19,0
+20,2024-01-07 22:36:24,1131,20,Product_20,Appliances,559.88,Credit Card,Address_20,0
+21,2024-01-08 07:22:31,1662,21,Product_21,Appliances,771.3,PayPal,Address_21,0
+22,2024-01-08 16:08:39,1309,22,Product_22,Clothing,945.32,PayPal,Address_22,0
+23,2024-01-09 00:54:46,1770,23,Product_23,Appliances,851.15,PayPal,Address_23,0
+24,2024-01-09 09:40:54,1344,24,Product_24,Books,254.87,Bank Transfer,Address_24,0
+25,2024-01-09 18:27:02,1492,25,Product_25,Appliances,456.04,Bank Transfer,Address_25,0
+26,2024-01-10 03:13:09,1414,26,Product_26,Electronics,137.87,Bank Transfer,Address_26,0
+27,2024-01-10 11:59:17,1806,27,Product_27,Electronics,954.51,Bank Transfer,Address_27,0
+28,2024-01-10 20:45:24,1386,28,Product_28,Appliances,610.11,PayPal,Address_28,0
+29,2024-01-11 05:31:32,1192,29,Product_29,Electronics,236.36,Credit Card,Address_29,0
+30,2024-01-11 14:17:39,1956,30,Product_30,Clothing,674.98,Bank Transfer,Address_30,0
+31,2024-01-11 23:03:47,1277,31,Product_31,Electronics,621.95,Bank Transfer,Address_31,1
+32,2024-01-12 07:49:55,1161,32,Product_32,Books,364.58,PayPal,Address_32,0
+33,2024-01-12 16:36:02,1460,33,Product_33,Electronics,122.42,PayPal,Address_33,0
+34,2024-01-13 01:22:10,1314,34,Product_34,Appliances,674.86,Bank Transfer,Address_34,0
+35,2024-01-13 10:08:17,1022,35,Product_35,Clothing,525.1,PayPal,Address_35,0
+36,2024-01-13 18:54:25,1253,36,Product_36,Appliances,774.6,PayPal,Address_36,0
+37,2024-01-14 03:40:32,1748,37,Product_37,Clothing,524.96,PayPal,Address_37,1
+38,2024-01-14 12:26:40,1857,38,Product_38,Electronics,853.66,Credit Card,Address_38,0
+39,2024-01-14 21:12:48,1561,39,Product_39,Electronics,556.39,Credit Card,Address_39,0
+40,2024-01-15 05:58:55,1475,40,Product_40,Appliances,565.33,Credit Card,Address_40,0
+41,2024-01-15 14:45:03,1059,41,Product_41,Appliances,877.89,PayPal,Address_41,0
+42,2024-01-15 23:31:10,1511,42,Product_42,Clothing,409.45,Bank Transfer,Address_42,0
+43,2024-01-16 08:17:18,1682,43,Product_43,Books,142.68,Credit Card,Address_43,0
+44,2024-01-16 17:03:25,1476,44,Product_44,Books,38.49,Bank Transfer,Address_44,0
+45,2024-01-17 01:49:33,1700,45,Product_45,Electronics,757.59,Bank Transfer,Address_45,0
+46,2024-01-17 10:35:41,1976,46,Product_46,Appliances,624.11,Bank Transfer,Address_46,1
+47,2024-01-17 19:21:48,1783,47,Product_47,Clothing,707.04,Bank Transfer,Address_47,0
+48,2024-01-18 04:07:56,1190,48,Product_48,Books,220.83,Credit Card,Address_48,0
+49,2024-01-18 12:54:03,1958,49,Product_49,Electronics,145.01,Credit Card,Address_49,0
+50,2024-01-18 21:40:11,1687,50,Product_50,Books,24.4,Bank Transfer,Address_50,0
+51,2024-01-19 06:26:18,1958,51,Product_51,Books,357.08,Credit Card,Address_51,0
+52,2024-01-19 15:12:26,1563,52,Product_52,Appliances,594.02,Credit Card,Address_52,0
+53,2024-01-19 23:58:34,1876,53,Product_53,Books,398.32,PayPal,Address_53,0
+54,2024-01-20 08:44:41,1567,54,Product_54,Books,443.1,Credit Card,Address_54,0
+55,2024-01-20 17:30:49,1244,55,Product_55,Appliances,905.12,PayPal,Address_55,0
+56,2024-01-21 02:16:56,1832,56,Product_56,Electronics,354.77,PayPal,Address_56,0
+57,2024-01-21 11:03:04,1505,57,Product_57,Electronics,518.85,Bank Transfer,Address_57,0
+58,2024-01-21 19:49:11,1131,58,Product_58,Electronics,785.82,PayPal,Address_58,0
+59,2024-01-22 04:35:19,1485,59,Product_59,Clothing,402.58,PayPal,Address_59,0
+60,2024-01-22 13:21:26,1819,60,Product_60,Appliances,625.87,Bank Transfer,Address_60,0
+61,2024-01-22 22:07:34,1647,61,Product_61,Clothing,863.74,Credit Card,Address_61,0
+62,2024-01-23 06:53:42,1021,62,Product_62,Books,950.03,Bank Transfer,Address_62,0
+63,2024-01-23 15:39:49,1841,63,Product_63,Clothing,155.6,Bank Transfer,Address_63,0
+64,2024-01-24 00:25:57,1167,64,Product_64,Books,927.32,PayPal,Address_64,0
+65,2024-01-24 09:12:04,1274,65,Product_65,Electronics,497.2,PayPal,Address_65,0
+66,2024-01-24 17:58:12,1388,66,Product_66,Clothing,265.66,Bank Transfer,Address_66,0
+67,2024-01-25 02:44:19,1601,67,Product_67,Books,464.54,Bank Transfer,Address_67,0
+68,2024-01-25 11:30:27,1316,68,Product_68,Books,980.23,PayPal,Address_68,0
+69,2024-01-25 20:16:35,1014,69,Product_69,Clothing,497.69,Bank Transfer,Address_69,0
+70,2024-01-26 05:02:42,1242,70,Product_70,Books,335.46,PayPal,Address_70,0
+71,2024-01-26 13:48:50,1777,71,Product_71,Books,637.07,Bank Transfer,Address_71,1
+72,2024-01-26 22:34:57,1346,72,Product_72,Books,247.74,Bank Transfer,Address_72,0
+73,2024-01-27 07:21:05,1565,73,Product_73,Electronics,85.1,Credit Card,Address_73,0
+74,2024-01-27 16:07:12,1898,74,Product_74,Books,137.59,Bank Transfer,Address_74,0
+75,2024-01-28 00:53:20,1340,75,Product_75,Electronics,136.77,Bank Transfer,Address_75,0
+76,2024-01-28 09:39:28,1092,76,Product_76,Books,160.38,Credit Card,Address_76,0
+77,2024-01-28 18:25:35,1367,77,Product_77,Appliances,147.44,Credit Card,Address_77,0
+78,2024-01-29 03:11:43,1956,78,Product_78,Appliances,644.47,Bank Transfer,Address_78,1
+79,2024-01-29 11:57:50,1455,79,Product_79,Clothing,190.06,Bank Transfer,Address_79,0
+80,2024-01-29 20:43:58,1428,80,Product_80,Appliances,352.21,PayPal,Address_80,0
+81,2024-01-30 05:30:05,1509,81,Product_81,Clothing,897.82,Bank Transfer,Address_81,0
+82,2024-01-30 14:16:13,1776,82,Product_82,Books,479.22,Credit Card,Address_82,0
+83,2024-01-30 23:02:21,1943,83,Product_83,Clothing,670.88,PayPal,Address_83,0
+84,2024-01-31 07:48:28,1035,84,Product_84,Clothing,180.6,Bank Transfer,Address_84,0
+85,2024-01-31 16:34:36,1206,85,Product_85,Electronics,200.37,Credit Card,Address_85,0
+86,2024-02-01 01:20:43,1081,86,Product_86,Clothing,50.46,Bank Transfer,Address_86,0
+87,2024-02-01 10:06:51,1932,87,Product_87,Books,177.25,Credit Card,Address_87,0
+88,2024-02-01 18:52:58,1562,88,Product_88,Electronics,285.8,PayPal,Address_88,0
+89,2024-02-02 03:39:06,1872,89,Product_89,Electronics,185.24,Bank Transfer,Address_89,0
+90,2024-02-02 12:25:14,1388,90,Product_90,Books,97.82,Bank Transfer,Address_90,0
+91,2024-02-02 21:11:21,1002,91,Product_91,Electronics,129.43,Bank Transfer,Address_91,0
+92,2024-02-03 05:57:29,1390,92,Product_92,Books,466.17,Credit Card,Address_92,0
+93,2024-02-03 14:43:36,1566,93,Product_93,Electronics,214.27,PayPal,Address_93,0
+94,2024-02-03 23:29:44,1106,94,Product_94,Electronics,370.63,PayPal,Address_94,0
+95,2024-02-04 08:15:51,1772,95,Product_95,Clothing,508.38,Credit Card,Address_95,0
+96,2024-02-04 17:01:59,1822,96,Product_96,Books,693.49,PayPal,Address_96,0
+97,2024-02-05 01:48:06,1477,97,Product_97,Appliances,48.92,PayPal,Address_97,0
+98,2024-02-05 10:34:14,1703,98,Product_98,Clothing,801.42,PayPal,Address_98,0
+99,2024-02-05 19:20:22,1402,99,Product_99,Books,631.62,PayPal,Address_99,0
+100,2024-02-06 04:06:29,1730,100,Product_100,Books,90.94,Credit Card,Address_100,0
+101,2024-02-06 12:52:37,1556,101,Product_101,Appliances,874.84,Credit Card,Address_101,0
+102,2024-02-06 21:38:44,1162,102,Product_102,Books,921.66,Credit Card,Address_102,0
+103,2024-02-07 06:24:52,1202,103,Product_103,Electronics,70.47,Credit Card,Address_103,1
+104,2024-02-07 15:10:59,1958,104,Product_104,Books,284.11,Bank Transfer,Address_104,0
+105,2024-02-07 23:57:07,1996,105,Product_105,Books,808.14,PayPal,Address_105,0
+106,2024-02-08 08:43:15,1270,106,Product_106,Clothing,750.78,PayPal,Address_106,0
+107,2024-02-08 17:29:22,1863,107,Product_107,Electronics,192.68,Bank Transfer,Address_107,0
+108,2024-02-09 02:15:30,1816,108,Product_108,Electronics,217.26,Credit Card,Address_108,0
+109,2024-02-09 11:01:37,1271,109,Product_109,Electronics,376.77,PayPal,Address_109,0
+110,2024-02-09 19:47:45,1456,110,Product_110,Clothing,489.68,Credit Card,Address_110,1
+111,2024-02-10 04:33:52,1462,111,Product_111,Appliances,622.07,Credit Card,Address_111,0
+112,2024-02-10 13:20:00,1727,112,Product_112,Electronics,375.22,Credit Card,Address_112,0
+113,2024-02-10 22:06:08,1252,113,Product_113,Electronics,467.91,Credit Card,Address_113,0
+114,2024-02-11 06:52:15,1702,114,Product_114,Clothing,750,Bank Transfer,Address_114,0
+115,2024-02-11 15:38:23,1296,115,Product_115,Books,46.32,PayPal,Address_115,0
+116,2024-02-12 00:24:30,1725,116,Product_116,Clothing,259.91,Credit Card,Address_116,0
+117,2024-02-12 09:10:38,1720,117,Product_117,Appliances,716.22,PayPal,Address_117,0
+118,2024-02-12 17:56:45,1749,118,Product_118,Electronics,896.25,Bank Transfer,Address_118,0
+119,2024-02-13 02:42:53,1338,119,Product_119,Books,516.56,PayPal,Address_119,0
+120,2024-02-13 11:29:01,1879,120,Product_120,Clothing,536.79,PayPal,Address_120,0
+121,2024-02-13 20:15:08,1053,121,Product_121,Appliances,116.1,Bank Transfer,Address_121,1
+122,2024-02-14 05:01:16,1792,122,Product_122,Appliances,452.94,Credit Card,Address_122,0
+123,2024-02-14 13:47:23,1922,123,Product_123,Appliances,537.29,Bank Transfer,Address_123,0
+124,2024-02-14 22:33:31,1217,124,Product_124,Books,250.05,Credit Card,Address_124,0
+125,2024-02-15 07:19:38,1764,125,Product_125,Clothing,276.55,PayPal,Address_125,1
+126,2024-02-15 16:05:46,1188,126,Product_126,Clothing,383.51,Credit Card,Address_126,1
+127,2024-02-16 00:51:54,1380,127,Product_127,Books,29.87,Credit Card,Address_127,0
+128,2024-02-16 09:38:01,1493,128,Product_128,Electronics,328.86,PayPal,Address_128,0
+129,2024-02-16 18:24:09,1041,129,Product_129,Clothing,219.33,Credit Card,Address_129,0
+130,2024-02-17 03:10:16,1157,130,Product_130,Clothing,334.22,PayPal,Address_130,0
+131,2024-02-17 11:56:24,1015,131,Product_131,Clothing,128.56,Bank Transfer,Address_131,0
+132,2024-02-17 20:42:31,1813,132,Product_132,Appliances,891.62,Bank Transfer,Address_132,0
+133,2024-02-18 05:28:39,1065,133,Product_133,Clothing,597.66,Credit Card,Address_133,0
+134,2024-02-18 14:14:46,1857,134,Product_134,Books,682.31,Credit Card,Address_134,0
+135,2024-02-18 23:00:54,1839,135,Product_135,Electronics,791.28,Bank Transfer,Address_135,0
+136,2024-02-19 07:47:02,1521,136,Product_136,Clothing,503.46,Credit Card,Address_136,0
+137,2024-02-19 16:33:09,1344,137,Product_137,Clothing,96.05,Bank Transfer,Address_137,0
+138,2024-02-20 01:19:17,1129,138,Product_138,Books,541.74,Credit Card,Address_138,0
+139,2024-02-20 10:05:24,1648,139,Product_139,Electronics,590.97,PayPal,Address_139,0
+140,2024-02-20 18:51:32,1472,140,Product_140,Clothing,747.99,Bank Transfer,Address_140,0
+141,2024-02-21 03:37:39,1063,141,Product_141,Clothing,437.34,Credit Card,Address_141,0
+142,2024-02-21 12:23:47,1139,142,Product_142,Electronics,136.3,PayPal,Address_142,1
+143,2024-02-21 21:09:55,1499,143,Product_143,Electronics,290.94,Bank Transfer,Address_143,0
+144,2024-02-22 05:56:02,1593,144,Product_144,Books,369.45,PayPal,Address_144,0
+145,2024-02-22 14:42:10,1392,145,Product_145,Electronics,649.46,Credit Card,Address_145,0
+146,2024-02-22 23:28:17,1675,146,Product_146,Books,575.07,Credit Card,Address_146,0
+147,2024-02-23 08:14:25,1419,147,Product_147,Electronics,362.54,Bank Transfer,Address_147,0
+148,2024-02-23 17:00:32,1289,148,Product_148,Electronics,986.65,Credit Card,Address_148,0
+149,2024-02-24 01:46:40,1379,149,Product_149,Electronics,609.72,Bank Transfer,Address_149,1
+150,2024-02-24 10:32:48,1773,150,Product_150,Appliances,244.85,Bank Transfer,Address_150,0
+151,2024-02-24 19:18:55,1490,151,Product_151,Clothing,110.76,Bank Transfer,Address_151,1
+152,2024-02-25 04:05:03,1231,152,Product_152,Books,161.33,Credit Card,Address_152,0
+153,2024-02-25 12:51:10,1041,153,Product_153,Clothing,253.5,Credit Card,Address_153,0
+154,2024-02-25 21:37:18,1028,154,Product_154,Appliances,169.07,Credit Card,Address_154,1
+155,2024-02-26 06:23:25,1135,155,Product_155,Electronics,194.7,Bank Transfer,Address_155,0
+156,2024-02-26 15:09:33,1201,156,Product_156,Books,292.24,Bank Transfer,Address_156,0
+157,2024-02-26 23:55:41,1840,157,Product_157,Books,181.64,Credit Card,Address_157,0
+158,2024-02-27 08:41:48,1780,158,Product_158,Electronics,897.8,Credit Card,Address_158,0
+159,2024-02-27 17:27:56,1930,159,Product_159,Electronics,89.43,Credit Card,Address_159,0
+160,2024-02-28 02:14:03,1033,160,Product_160,Electronics,529.27,Credit Card,Address_160,0
+161,2024-02-28 11:00:11,1048,161,Product_161,Appliances,416.29,PayPal,Address_161,0
+162,2024-02-28 19:46:18,1503,162,Product_162,Electronics,982.55,PayPal,Address_162,0
+163,2024-02-29 04:32:26,1407,163,Product_163,Clothing,120.92,Bank Transfer,Address_163,0
+164,2024-02-29 13:18:34,1574,164,Product_164,Books,403.88,PayPal,Address_164,0
+165,2024-02-29 22:04:41,1728,165,Product_165,Electronics,969.78,Bank Transfer,Address_165,0
+166,2024-03-01 06:50:49,1805,166,Product_166,Books,866.85,PayPal,Address_166,0
+167,2024-03-01 15:36:56,1099,167,Product_167,Electronics,818.9,Bank Transfer,Address_167,0
+168,2024-03-02 00:23:04,1684,168,Product_168,Books,265.32,Credit Card,Address_168,1
+169,2024-03-02 09:09:11,1872,169,Product_169,Electronics,179.18,PayPal,Address_169,0
+170,2024-03-02 17:55:19,1726,170,Product_170,Electronics,671.96,Credit Card,Address_170,0
+171,2024-03-03 02:41:26,1987,171,Product_171,Clothing,930.08,Bank Transfer,Address_171,0
+172,2024-03-03 11:27:34,1547,172,Product_172,Clothing,561.2,PayPal,Address_172,0
+173,2024-03-03 20:13:42,1961,173,Product_173,Clothing,575.9,PayPal,Address_173,1
+174,2024-03-04 04:59:49,1739,174,Product_174,Clothing,287.18,Credit Card,Address_174,0
+175,2024-03-04 13:45:57,1613,175,Product_175,Electronics,771.8,PayPal,Address_175,0
+176,2024-03-04 22:32:04,1943,176,Product_176,Clothing,195.17,PayPal,Address_176,0
+177,2024-03-05 07:18:12,1462,177,Product_177,Appliances,330.44,PayPal,Address_177,0
+178,2024-03-05 16:04:19,1643,178,Product_178,Books,431.18,Credit Card,Address_178,0
+179,2024-03-06 00:50:27,1769,179,Product_179,Books,512.53,Credit Card,Address_179,0
+180,2024-03-06 09:36:35,1005,180,Product_180,Books,249.99,Credit Card,Address_180,0
+181,2024-03-06 18:22:42,1218,181,Product_181,Appliances,123.69,Credit Card,Address_181,0
+182,2024-03-07 03:08:50,1503,182,Product_182,Electronics,614.51,Credit Card,Address_182,0
+183,2024-03-07 11:54:57,1767,183,Product_183,Electronics,295.74,PayPal,Address_183,0
+184,2024-03-07 20:41:05,1398,184,Product_184,Clothing,585.43,Bank Transfer,Address_184,0
+185,2024-03-08 05:27:12,1871,185,Product_185,Books,162.82,PayPal,Address_185,1
+186,2024-03-08 14:13:20,1795,186,Product_186,Clothing,486.33,Bank Transfer,Address_186,0
+187,2024-03-08 22:59:28,1393,187,Product_187,Clothing,537.26,Bank Transfer,Address_187,1
+188,2024-03-09 07:45:35,1207,188,Product_188,Electronics,61.31,Credit Card,Address_188,0
+189,2024-03-09 16:31:43,1015,189,Product_189,Electronics,343.24,PayPal,Address_189,0
+190,2024-03-10 01:17:50,1858,190,Product_190,Electronics,143.07,PayPal,Address_190,0
+191,2024-03-10 10:03:58,1554,191,Product_191,Books,72.74,PayPal,Address_191,0
+192,2024-03-10 18:50:05,1892,192,Product_192,Clothing,990.06,Bank Transfer,Address_192,0
+193,2024-03-11 03:36:13,1461,193,Product_193,Books,329.13,Credit Card,Address_193,0
+194,2024-03-11 12:22:21,1691,194,Product_194,Books,811.78,Credit Card,Address_194,0
+195,2024-03-11 21:08:28,1575,195,Product_195,Books,262.09,Credit Card,Address_195,0
+196,2024-03-12 05:54:36,1864,196,Product_196,Books,684.69,PayPal,Address_196,0
+197,2024-03-12 14:40:43,1743,197,Product_197,Appliances,762.63,Bank Transfer,Address_197,0
+198,2024-03-12 23:26:51,1241,198,Product_198,Appliances,599.68,Credit Card,Address_198,0
+199,2024-03-13 08:12:58,1564,199,Product_199,Books,476.86,Bank Transfer,Address_199,0
+200,2024-03-13 16:59:06,1096,200,Product_200,Books,417.72,Credit Card,Address_200,0
+201,2024-03-14 01:45:14,1900,201,Product_201,Books,355.38,PayPal,Address_201,0
+202,2024-03-14 10:31:21,1734,202,Product_202,Appliances,930.23,Credit Card,Address_202,1
+203,2024-03-14 19:17:29,1485,203,Product_203,Electronics,832.31,PayPal,Address_203,0
+204,2024-03-15 04:03:36,1407,204,Product_204,Books,965.38,PayPal,Address_204,0
+205,2024-03-15 12:49:44,1231,205,Product_205,Clothing,133.05,PayPal,Address_205,1
+206,2024-03-15 21:35:51,1749,206,Product_206,Books,733.56,Credit Card,Address_206,0
+207,2024-03-16 06:21:59,1655,207,Product_207,Clothing,938.96,Credit Card,Address_207,0
+208,2024-03-16 15:08:06,1171,208,Product_208,Appliances,189.42,PayPal,Address_208,0
+209,2024-03-16 23:54:14,1541,209,Product_209,Electronics,75.83,PayPal,Address_209,0
+210,2024-03-17 08:40:22,1036,210,Product_210,Clothing,743.71,Credit Card,Address_210,0
+211,2024-03-17 17:26:29,1525,211,Product_211,Books,578.73,Credit Card,Address_211,0
+212,2024-03-18 02:12:37,1160,212,Product_212,Electronics,843.41,PayPal,Address_212,0
+213,2024-03-18 10:58:44,1839,213,Product_213,Clothing,148.37,Credit Card,Address_213,0
+214,2024-03-18 19:44:52,1699,214,Product_214,Clothing,797.31,Bank Transfer,Address_214,1
+215,2024-03-19 04:30:59,1243,215,Product_215,Clothing,209.61,Bank Transfer,Address_215,0
+216,2024-03-19 13:17:07,1086,216,Product_216,Books,172.02,Credit Card,Address_216,0
+217,2024-03-19 22:03:15,1796,217,Product_217,Books,172.62,PayPal,Address_217,0
+218,2024-03-20 06:49:22,1578,218,Product_218,Books,816.43,Bank Transfer,Address_218,0
+219,2024-03-20 15:35:30,1682,219,Product_219,Books,668.55,Credit Card,Address_219,0
+220,2024-03-21 00:21:37,1557,220,Product_220,Electronics,527.83,Bank Transfer,Address_220,0
+221,2024-03-21 09:07:45,1574,221,Product_221,Clothing,365.24,Credit Card,Address_221,0
+222,2024-03-21 17:53:52,1953,222,Product_222,Electronics,878.43,PayPal,Address_222,0
+223,2024-03-22 02:40:00,1646,223,Product_223,Books,398.52,Bank Transfer,Address_223,0
+224,2024-03-22 11:26:08,1796,224,Product_224,Electronics,818.43,Credit Card,Address_224,0
+225,2024-03-22 20:12:15,1028,225,Product_225,Clothing,444.74,Bank Transfer,Address_225,0
+226,2024-03-23 04:58:23,1620,226,Product_226,Clothing,383.17,PayPal,Address_226,0
+227,2024-03-23 13:44:30,1556,227,Product_227,Electronics,468.05,PayPal,Address_227,0
+228,2024-03-23 22:30:38,1340,228,Product_228,Appliances,308.36,PayPal,Address_228,0
+229,2024-03-24 07:16:45,1798,229,Product_229,Appliances,750.13,PayPal,Address_229,0
+230,2024-03-24 16:02:53,1958,230,Product_230,Electronics,507.69,Bank Transfer,Address_230,0
+231,2024-03-25 00:49:01,1331,231,Product_231,Clothing,239.89,Credit Card,Address_231,0
+232,2024-03-25 09:35:08,1640,232,Product_232,Clothing,900.58,Bank Transfer,Address_232,0
+233,2024-03-25 18:21:16,1506,233,Product_233,Books,390.05,Bank Transfer,Address_233,0
+234,2024-03-26 03:07:23,1348,234,Product_234,Appliances,548.12,PayPal,Address_234,0
+235,2024-03-26 11:53:31,1473,235,Product_235,Books,907.41,PayPal,Address_235,0
+236,2024-03-26 20:39:38,1231,236,Product_236,Electronics,628,Bank Transfer,Address_236,0
+237,2024-03-27 05:25:46,1190,237,Product_237,Clothing,125.73,PayPal,Address_237,0
+238,2024-03-27 14:11:54,1225,238,Product_238,Clothing,940.43,PayPal,Address_238,0
+239,2024-03-27 22:58:01,1385,239,Product_239,Appliances,631.43,Credit Card,Address_239,0
+240,2024-03-28 07:44:09,1377,240,Product_240,Books,341.56,Credit Card,Address_240,0
+241,2024-03-28 16:30:16,1283,241,Product_241,Books,147.88,PayPal,Address_241,1
+242,2024-03-29 01:16:24,1958,242,Product_242,Books,796.08,Bank Transfer,Address_242,0
+243,2024-03-29 10:02:31,1633,243,Product_243,Appliances,623.87,PayPal,Address_243,1
+244,2024-03-29 18:48:39,1628,244,Product_244,Appliances,538.13,Credit Card,Address_244,0
+245,2024-03-30 03:34:46,1973,245,Product_245,Electronics,894.95,PayPal,Address_245,0
+246,2024-03-30 12:20:54,1745,246,Product_246,Books,790.71,Credit Card,Address_246,0
+247,2024-03-30 21:07:02,1259,247,Product_247,Clothing,160.16,Credit Card,Address_247,0
+248,2024-03-31 05:53:09,1359,248,Product_248,Clothing,318.6,PayPal,Address_248,0
+249,2024-03-31 14:39:17,1710,249,Product_249,Appliances,256,Bank Transfer,Address_249,0
+250,2024-03-31 23:25:24,1456,250,Product_250,Electronics,746.51,Bank Transfer,Address_250,0
+251,2024-04-01 08:11:32,1411,251,Product_251,Clothing,43.2,PayPal,Address_251,0
+252,2024-04-01 16:57:39,1649,252,Product_252,Electronics,574.19,Bank Transfer,Address_252,0
+253,2024-04-02 01:43:47,1318,253,Product_253,Books,764.83,Credit Card,Address_253,0
+254,2024-04-02 10:29:55,1677,254,Product_254,Clothing,878,PayPal,Address_254,0
+255,2024-04-02 19:16:02,1225,255,Product_255,Books,348.66,Bank Transfer,Address_255,0
+256,2024-04-03 04:02:10,1819,256,Product_256,Books,823.04,PayPal,Address_256,0
+257,2024-04-03 12:48:17,1234,257,Product_257,Electronics,119.53,Credit Card,Address_257,0
+258,2024-04-03 21:34:25,1684,258,Product_258,Books,847.99,Credit Card,Address_258,0
+259,2024-04-04 06:20:32,1664,259,Product_259,Books,136.21,Bank Transfer,Address_259,0
+260,2024-04-04 15:06:40,1975,260,Product_260,Electronics,403.31,Credit Card,Address_260,1
+261,2024-04-04 23:52:48,1827,261,Product_261,Electronics,799.32,Bank Transfer,Address_261,0
+262,2024-04-05 08:38:55,1374,262,Product_262,Books,158.42,Credit Card,Address_262,0
+263,2024-04-05 17:25:03,1672,263,Product_263,Electronics,236.96,PayPal,Address_263,0
+264,2024-04-06 02:11:10,1608,264,Product_264,Clothing,725.03,PayPal,Address_264,0
+265,2024-04-06 10:57:18,1472,265,Product_265,Appliances,722.84,Credit Card,Address_265,0
+266,2024-04-06 19:43:25,1233,266,Product_266,Appliances,644.74,Bank Transfer,Address_266,0
+267,2024-04-07 04:29:33,1692,267,Product_267,Clothing,697.01,Credit Card,Address_267,0
+268,2024-04-07 13:15:41,1113,268,Product_268,Books,547.3,Credit Card,Address_268,1
+269,2024-04-07 22:01:48,1830,269,Product_269,Books,259.28,Credit Card,Address_269,0
+270,2024-04-08 06:47:56,1497,270,Product_270,Books,352.24,Bank Transfer,Address_270,0
+271,2024-04-08 15:34:03,1442,271,Product_271,Electronics,189.78,PayPal,Address_271,0
+272,2024-04-09 00:20:11,1564,272,Product_272,Appliances,909.37,PayPal,Address_272,0
+273,2024-04-09 09:06:18,1268,273,Product_273,Clothing,587.56,PayPal,Address_273,0
+274,2024-04-09 17:52:26,1510,274,Product_274,Appliances,406.84,PayPal,Address_274,0
+275,2024-04-10 02:38:34,1807,275,Product_275,Electronics,467.39,Credit Card,Address_275,0
+276,2024-04-10 11:24:41,1386,276,Product_276,Appliances,947.81,Credit Card,Address_276,0
+277,2024-04-10 20:10:49,1387,277,Product_277,Clothing,161.82,Bank Transfer,Address_277,0
+278,2024-04-11 04:56:56,1113,278,Product_278,Electronics,590.37,PayPal,Address_278,0
+279,2024-04-11 13:43:04,1613,279,Product_279,Appliances,510.83,PayPal,Address_279,0
+280,2024-04-11 22:29:11,1625,280,Product_280,Appliances,615.34,Credit Card,Address_280,0
+281,2024-04-12 07:15:19,1952,281,Product_281,Electronics,27.93,Credit Card,Address_281,0
+282,2024-04-12 16:01:26,1081,282,Product_282,Appliances,873.4,PayPal,Address_282,0
+283,2024-04-13 00:47:34,1699,283,Product_283,Books,932.8,PayPal,Address_283,0
+284,2024-04-13 09:33:42,1113,284,Product_284,Books,569.48,Credit Card,Address_284,0
+285,2024-04-13 18:19:49,1002,285,Product_285,Clothing,699.68,PayPal,Address_285,0
+286,2024-04-14 03:05:57,1642,286,Product_286,Books,923.27,Credit Card,Address_286,0
+287,2024-04-14 11:52:04,1220,287,Product_287,Clothing,710.17,Credit Card,Address_287,1
+288,2024-04-14 20:38:12,1566,288,Product_288,Appliances,161.01,Credit Card,Address_288,0
+289,2024-04-15 05:24:19,1855,289,Product_289,Appliances,580.53,Credit Card,Address_289,0
+290,2024-04-15 14:10:27,1997,290,Product_290,Clothing,610.65,PayPal,Address_290,0
+291,2024-04-15 22:56:35,1736,291,Product_291,Books,429.89,Credit Card,Address_291,0
+292,2024-04-16 07:42:42,1225,292,Product_292,Clothing,739.08,PayPal,Address_292,0
+293,2024-04-16 16:28:50,1385,293,Product_293,Electronics,935.02,PayPal,Address_293,0
+294,2024-04-17 01:14:57,1403,294,Product_294,Appliances,926.31,Credit Card,Address_294,0
+295,2024-04-17 10:01:05,1638,295,Product_295,Electronics,456.33,Credit Card,Address_295,0
+296,2024-04-17 18:47:12,1130,296,Product_296,Appliances,122.11,PayPal,Address_296,0
+297,2024-04-18 03:33:20,1053,297,Product_297,Appliances,984.99,PayPal,Address_297,0
+298,2024-04-18 12:19:28,1684,298,Product_298,Books,840.51,Bank Transfer,Address_298,0
+299,2024-04-18 21:05:35,1730,299,Product_299,Appliances,133.42,Bank Transfer,Address_299,0
+300,2024-04-19 05:51:43,1672,300,Product_300,Electronics,921.63,Credit Card,Address_300,0
+301,2024-04-19 14:37:50,1710,301,Product_301,Clothing,871.2,Credit Card,Address_301,0
+302,2024-04-19 23:23:58,1416,302,Product_302,Clothing,523.65,Credit Card,Address_302,1
+303,2024-04-20 08:10:05,1247,303,Product_303,Appliances,595.36,PayPal,Address_303,0
+304,2024-04-20 16:56:13,1836,304,Product_304,Appliances,405.01,PayPal,Address_304,0
+305,2024-04-21 01:42:21,1439,305,Product_305,Clothing,64.21,PayPal,Address_305,0
+306,2024-04-21 10:28:28,1203,306,Product_306,Clothing,341.85,Credit Card,Address_306,0
+307,2024-04-21 19:14:36,1184,307,Product_307,Appliances,804.82,Credit Card,Address_307,0
+308,2024-04-22 04:00:43,1123,308,Product_308,Books,14.59,Credit Card,Address_308,0
+309,2024-04-22 12:46:51,1401,309,Product_309,Books,340.16,Bank Transfer,Address_309,0
+310,2024-04-22 21:32:58,1767,310,Product_310,Clothing,404.19,Bank Transfer,Address_310,0
+311,2024-04-23 06:19:06,1294,311,Product_311,Electronics,542.02,Credit Card,Address_311,0
+312,2024-04-23 15:05:14,1280,312,Product_312,Clothing,920.66,Credit Card,Address_312,0
+313,2024-04-23 23:51:21,1837,313,Product_313,Clothing,352.88,Bank Transfer,Address_313,0
+314,2024-04-24 08:37:29,1884,314,Product_314,Books,353.48,Bank Transfer,Address_314,1
+315,2024-04-24 17:23:36,1610,315,Product_315,Books,740.13,Bank Transfer,Address_315,0
+316,2024-04-25 02:09:44,1198,316,Product_316,Appliances,457.7,Bank Transfer,Address_316,0
+317,2024-04-25 10:55:51,1982,317,Product_317,Books,232.36,PayPal,Address_317,1
+318,2024-04-25 19:41:59,1907,318,Product_318,Clothing,457.92,Bank Transfer,Address_318,0
+319,2024-04-26 04:28:06,1511,319,Product_319,Clothing,149.45,Credit Card,Address_319,0
+320,2024-04-26 13:14:14,1752,320,Product_320,Clothing,184.62,Bank Transfer,Address_320,0
+321,2024-04-26 22:00:22,1144,321,Product_321,Clothing,503.38,Credit Card,Address_321,0
+322,2024-04-27 06:46:29,1609,322,Product_322,Electronics,424.74,PayPal,Address_322,0
+323,2024-04-27 15:32:37,1201,323,Product_323,Clothing,915.7,Credit Card,Address_323,0
+324,2024-04-28 00:18:44,1124,324,Product_324,Electronics,368.77,PayPal,Address_324,0
+325,2024-04-28 09:04:52,1187,325,Product_325,Appliances,584.78,Credit Card,Address_325,1
+326,2024-04-28 17:50:59,1326,326,Product_326,Appliances,635.94,Credit Card,Address_326,0
+327,2024-04-29 02:37:07,1464,327,Product_327,Appliances,22.96,Credit Card,Address_327,0
+328,2024-04-29 11:23:15,1349,328,Product_328,Appliances,666.9,PayPal,Address_328,0
+329,2024-04-29 20:09:22,1771,329,Product_329,Books,186.26,Credit Card,Address_329,0
+330,2024-04-30 04:55:30,1660,330,Product_330,Clothing,961.46,Credit Card,Address_330,0
+331,2024-04-30 13:41:37,1764,331,Product_331,Appliances,157.18,Bank Transfer,Address_331,1
+332,2024-04-30 22:27:45,1955,332,Product_332,Clothing,420.48,Credit Card,Address_332,0
+333,2024-05-01 07:13:52,1932,333,Product_333,Clothing,94.5,Bank Transfer,Address_333,0
+334,2024-05-01 16:00:00,1403,334,Product_334,Electronics,996.91,Credit Card,Address_334,0
+335,2024-05-02 00:46:08,1346,335,Product_335,Clothing,507.17,PayPal,Address_335,0
+336,2024-05-02 09:32:15,1963,336,Product_336,Appliances,599.43,PayPal,Address_336,0
+337,2024-05-02 18:18:23,1511,337,Product_337,Books,76.41,PayPal,Address_337,0
+338,2024-05-03 03:04:30,1147,338,Product_338,Electronics,752.46,Bank Transfer,Address_338,0
+339,2024-05-03 11:50:38,1148,339,Product_339,Appliances,217.81,Bank Transfer,Address_339,0
+340,2024-05-03 20:36:45,1864,340,Product_340,Appliances,899.07,Credit Card,Address_340,0
+341,2024-05-04 05:22:53,1711,341,Product_341,Appliances,213.09,Credit Card,Address_341,1
+342,2024-05-04 14:09:01,1820,342,Product_342,Appliances,198.78,Credit Card,Address_342,0
+343,2024-05-04 22:55:08,1489,343,Product_343,Electronics,46.18,PayPal,Address_343,0
+344,2024-05-05 07:41:16,1929,344,Product_344,Appliances,477.35,Credit Card,Address_344,0
+345,2024-05-05 16:27:23,1936,345,Product_345,Books,569.19,Bank Transfer,Address_345,0
+346,2024-05-06 01:13:31,1640,346,Product_346,Books,75.05,Credit Card,Address_346,0
+347,2024-05-06 09:59:38,1551,347,Product_347,Electronics,777.77,PayPal,Address_347,0
+348,2024-05-06 18:45:46,1338,348,Product_348,Appliances,458.76,Bank Transfer,Address_348,0
+349,2024-05-07 03:31:54,1872,349,Product_349,Clothing,529.15,Bank Transfer,Address_349,0
+350,2024-05-07 12:18:01,1641,350,Product_350,Books,446.36,Bank Transfer,Address_350,0
+351,2024-05-07 21:04:09,1779,351,Product_351,Books,406.76,Credit Card,Address_351,1
+352,2024-05-08 05:50:16,1988,352,Product_352,Electronics,564.04,PayPal,Address_352,1
+353,2024-05-08 14:36:24,1953,353,Product_353,Clothing,163.69,Bank Transfer,Address_353,0
+354,2024-05-08 23:22:31,1473,354,Product_354,Electronics,190.11,Credit Card,Address_354,0
+355,2024-05-09 08:08:39,1946,355,Product_355,Electronics,863.17,Credit Card,Address_355,0
+356,2024-05-09 16:54:46,1151,356,Product_356,Books,946.65,Bank Transfer,Address_356,0
+357,2024-05-10 01:40:54,1415,357,Product_357,Clothing,379.58,Credit Card,Address_357,0
+358,2024-05-10 10:27:02,1990,358,Product_358,Appliances,278.04,PayPal,Address_358,0
+359,2024-05-10 19:13:09,1298,359,Product_359,Appliances,647.56,Bank Transfer,Address_359,0
+360,2024-05-11 03:59:17,1611,360,Product_360,Books,414.65,Credit Card,Address_360,0
+361,2024-05-11 12:45:24,1263,361,Product_361,Clothing,35.13,Credit Card,Address_361,0
+362,2024-05-11 21:31:32,1764,362,Product_362,Appliances,164.59,Credit Card,Address_362,0
+363,2024-05-12 06:17:39,1144,363,Product_363,Appliances,718.81,PayPal,Address_363,0
+364,2024-05-12 15:03:47,1346,364,Product_364,Clothing,662.33,Bank Transfer,Address_364,0
+365,2024-05-12 23:49:55,1624,365,Product_365,Appliances,36.83,Bank Transfer,Address_365,0
+366,2024-05-13 08:36:02,1572,366,Product_366,Electronics,229.75,PayPal,Address_366,0
+367,2024-05-13 17:22:10,1881,367,Product_367,Electronics,238.76,Credit Card,Address_367,0
+368,2024-05-14 02:08:17,1002,368,Product_368,Appliances,675.17,PayPal,Address_368,0
+369,2024-05-14 10:54:25,1897,369,Product_369,Appliances,29.51,Credit Card,Address_369,0
+370,2024-05-14 19:40:32,1304,370,Product_370,Clothing,113.07,PayPal,Address_370,0
+371,2024-05-15 04:26:40,1254,371,Product_371,Electronics,801.92,Credit Card,Address_371,0
+372,2024-05-15 13:12:48,1652,372,Product_372,Books,186.76,Bank Transfer,Address_372,0
+373,2024-05-15 21:58:55,1453,373,Product_373,Books,656.22,PayPal,Address_373,0
+374,2024-05-16 06:45:03,1037,374,Product_374,Clothing,245.8,Bank Transfer,Address_374,0
+375,2024-05-16 15:31:10,1160,375,Product_375,Clothing,108.45,Bank Transfer,Address_375,0
+376,2024-05-17 00:17:18,1009,376,Product_376,Appliances,250.74,Bank Transfer,Address_376,1
+377,2024-05-17 09:03:25,1233,377,Product_377,Appliances,725.04,Credit Card,Address_377,0
+378,2024-05-17 17:49:33,1099,378,Product_378,Electronics,857.14,PayPal,Address_378,0
+379,2024-05-18 02:35:41,1659,379,Product_379,Electronics,831.92,Bank Transfer,Address_379,0
+380,2024-05-18 11:21:48,1816,380,Product_380,Books,403.21,Bank Transfer,Address_380,0
+381,2024-05-18 20:07:56,1208,381,Product_381,Appliances,671.4,PayPal,Address_381,0
+382,2024-05-19 04:54:03,1131,382,Product_382,Appliances,212.93,Bank Transfer,Address_382,0
+383,2024-05-19 13:40:11,1404,383,Product_383,Appliances,300.22,Credit Card,Address_383,0
+384,2024-05-19 22:26:18,1152,384,Product_384,Appliances,897.37,PayPal,Address_384,0
+385,2024-05-20 07:12:26,1054,385,Product_385,Clothing,22.87,PayPal,Address_385,0
+386,2024-05-20 15:58:34,1120,386,Product_386,Clothing,94.65,PayPal,Address_386,0
+387,2024-05-21 00:44:41,1673,387,Product_387,Appliances,215.81,PayPal,Address_387,0
+388,2024-05-21 09:30:49,1920,388,Product_388,Books,36.27,Bank Transfer,Address_388,0
+389,2024-05-21 18:16:56,1628,389,Product_389,Books,189.62,PayPal,Address_389,0
+390,2024-05-22 03:03:04,1587,390,Product_390,Appliances,587.21,PayPal,Address_390,0
+391,2024-05-22 11:49:11,1625,391,Product_391,Clothing,427.21,Credit Card,Address_391,0
+392,2024-05-22 20:35:19,1968,392,Product_392,Clothing,893.74,Credit Card,Address_392,0
+393,2024-05-23 05:21:26,1420,393,Product_393,Appliances,819.27,Credit Card,Address_393,1
+394,2024-05-23 14:07:34,1422,394,Product_394,Books,348.4,Bank Transfer,Address_394,0
+395,2024-05-23 22:53:42,1104,395,Product_395,Books,266.83,Credit Card,Address_395,0
+396,2024-05-24 07:39:49,1852,396,Product_396,Electronics,385.9,Bank Transfer,Address_396,0
+397,2024-05-24 16:25:57,1254,397,Product_397,Electronics,594.39,Bank Transfer,Address_397,0
+398,2024-05-25 01:12:04,1227,398,Product_398,Electronics,275.38,Bank Transfer,Address_398,0
+399,2024-05-25 09:58:12,1112,399,Product_399,Appliances,627.91,Bank Transfer,Address_399,1
+400,2024-05-25 18:44:19,1510,400,Product_400,Electronics,415.32,PayPal,Address_400,0
+401,2024-05-26 03:30:27,1473,401,Product_401,Clothing,556.53,PayPal,Address_401,0
+402,2024-05-26 12:16:35,1099,402,Product_402,Electronics,441.77,PayPal,Address_402,0
+403,2024-05-26 21:02:42,1153,403,Product_403,Books,301.52,Bank Transfer,Address_403,0
+404,2024-05-27 05:48:50,1861,404,Product_404,Appliances,948.97,PayPal,Address_404,0
+405,2024-05-27 14:34:57,1914,405,Product_405,Clothing,765.97,PayPal,Address_405,0
+406,2024-05-27 23:21:05,1896,406,Product_406,Electronics,148.71,Credit Card,Address_406,0
+407,2024-05-28 08:07:12,1878,407,Product_407,Clothing,869.78,Credit Card,Address_407,0
+408,2024-05-28 16:53:20,1338,408,Product_408,Clothing,492.56,Credit Card,Address_408,0
+409,2024-05-29 01:39:28,1706,409,Product_409,Electronics,895.61,Bank Transfer,Address_409,0
+410,2024-05-29 10:25:35,1822,410,Product_410,Books,801.86,Credit Card,Address_410,0
+411,2024-05-29 19:11:43,1163,411,Product_411,Appliances,430.96,PayPal,Address_411,0
+412,2024-05-30 03:57:50,1720,412,Product_412,Books,32.24,PayPal,Address_412,0
+413,2024-05-30 12:43:58,1957,413,Product_413,Appliances,275.99,PayPal,Address_413,0
+414,2024-05-30 21:30:05,1681,414,Product_414,Appliances,546.22,Bank Transfer,Address_414,0
+415,2024-05-31 06:16:13,1996,415,Product_415,Books,637.14,Bank Transfer,Address_415,0
+416,2024-05-31 15:02:21,1161,416,Product_416,Books,265.31,PayPal,Address_416,0
+417,2024-05-31 23:48:28,1580,417,Product_417,Appliances,147.96,Bank Transfer,Address_417,0
+418,2024-06-01 08:34:36,1801,418,Product_418,Appliances,836.58,PayPal,Address_418,0
+419,2024-06-01 17:20:43,1398,419,Product_419,Appliances,984.56,Credit Card,Address_419,0
+420,2024-06-02 02:06:51,1277,420,Product_420,Books,530.43,Credit Card,Address_420,0
+421,2024-06-02 10:52:58,1816,421,Product_421,Appliances,179.96,Credit Card,Address_421,0
+422,2024-06-02 19:39:06,1916,422,Product_422,Books,279.58,Bank Transfer,Address_422,0
+423,2024-06-03 04:25:14,1504,423,Product_423,Clothing,28.21,Bank Transfer,Address_423,0
+424,2024-06-03 13:11:21,1896,424,Product_424,Appliances,915.16,Credit Card,Address_424,0
+425,2024-06-03 21:57:29,1392,425,Product_425,Books,126.57,Bank Transfer,Address_425,0
+426,2024-06-04 06:43:36,1135,426,Product_426,Electronics,580.75,PayPal,Address_426,0
+427,2024-06-04 15:29:44,1195,427,Product_427,Clothing,281.31,Bank Transfer,Address_427,0
+428,2024-06-05 00:15:51,1401,428,Product_428,Electronics,558.64,Credit Card,Address_428,0
+429,2024-06-05 09:01:59,1640,429,Product_429,Clothing,654.91,PayPal,Address_429,0
+430,2024-06-05 17:48:06,1033,430,Product_430,Books,831.44,Credit Card,Address_430,0
+431,2024-06-06 02:34:14,1688,431,Product_431,Clothing,214.36,PayPal,Address_431,0
+432,2024-06-06 11:20:22,1460,432,Product_432,Clothing,20.89,Credit Card,Address_432,0
+433,2024-06-06 20:06:29,1955,433,Product_433,Clothing,145.52,Credit Card,Address_433,0
+434,2024-06-07 04:52:37,1883,434,Product_434,Electronics,901.02,Bank Transfer,Address_434,0
+435,2024-06-07 13:38:44,1470,435,Product_435,Appliances,875.15,Bank Transfer,Address_435,0
+436,2024-06-07 22:24:52,1375,436,Product_436,Electronics,601.44,PayPal,Address_436,0
+437,2024-06-08 07:10:59,1022,437,Product_437,Books,604.51,PayPal,Address_437,0
+438,2024-06-08 15:57:07,1750,438,Product_438,Clothing,668.39,Bank Transfer,Address_438,0
+439,2024-06-09 00:43:15,1670,439,Product_439,Appliances,183.62,PayPal,Address_439,0
+440,2024-06-09 09:29:22,1038,440,Product_440,Clothing,915.27,Bank Transfer,Address_440,0
+441,2024-06-09 18:15:30,1230,441,Product_441,Clothing,424.58,PayPal,Address_441,1
+442,2024-06-10 03:01:37,1365,442,Product_442,Clothing,389.31,Bank Transfer,Address_442,1
+443,2024-06-10 11:47:45,1563,443,Product_443,Appliances,523.73,Bank Transfer,Address_443,0
+444,2024-06-10 20:33:52,1438,444,Product_444,Clothing,56.5,Bank Transfer,Address_444,0
+445,2024-06-11 05:20:00,1776,445,Product_445,Books,174.62,Credit Card,Address_445,0
+446,2024-06-11 14:06:08,1283,446,Product_446,Books,740.65,PayPal,Address_446,0
+447,2024-06-11 22:52:15,1027,447,Product_447,Appliances,91.97,Bank Transfer,Address_447,0
+448,2024-06-12 07:38:23,1226,448,Product_448,Clothing,607.12,PayPal,Address_448,0
+449,2024-06-12 16:24:30,1277,449,Product_449,Electronics,252.9,Bank Transfer,Address_449,0
+450,2024-06-13 01:10:38,1798,450,Product_450,Books,395.4,PayPal,Address_450,0
+451,2024-06-13 09:56:45,1609,451,Product_451,Appliances,295.81,Bank Transfer,Address_451,0
+452,2024-06-13 18:42:53,1284,452,Product_452,Books,362.12,Credit Card,Address_452,0
+453,2024-06-14 03:29:01,1879,453,Product_453,Clothing,721.86,PayPal,Address_453,0
+454,2024-06-14 12:15:08,1960,454,Product_454,Books,304.15,PayPal,Address_454,0
+455,2024-06-14 21:01:16,1481,455,Product_455,Electronics,570.74,Bank Transfer,Address_455,0
+456,2024-06-15 05:47:23,1453,456,Product_456,Appliances,481.29,Bank Transfer,Address_456,0
+457,2024-06-15 14:33:31,1829,457,Product_457,Clothing,667.03,Bank Transfer,Address_457,0
+458,2024-06-15 23:19:38,1816,458,Product_458,Clothing,937.46,Bank Transfer,Address_458,0
+459,2024-06-16 08:05:46,1659,459,Product_459,Clothing,735.25,Credit Card,Address_459,0
+460,2024-06-16 16:51:54,1516,460,Product_460,Books,222.79,Credit Card,Address_460,0
+461,2024-06-17 01:38:01,1547,461,Product_461,Appliances,40.87,Credit Card,Address_461,0
+462,2024-06-17 10:24:09,1192,462,Product_462,Books,269.64,Credit Card,Address_462,1
+463,2024-06-17 19:10:16,1049,463,Product_463,Books,599.13,Bank Transfer,Address_463,0
+464,2024-06-18 03:56:24,1512,464,Product_464,Electronics,60.91,Bank Transfer,Address_464,0
+465,2024-06-18 12:42:31,1017,465,Product_465,Appliances,501.4,Credit Card,Address_465,0
+466,2024-06-18 21:28:39,1172,466,Product_466,Electronics,600.87,Bank Transfer,Address_466,0
+467,2024-06-19 06:14:46,1220,467,Product_467,Electronics,340.9,Bank Transfer,Address_467,0
+468,2024-06-19 15:00:54,1158,468,Product_468,Clothing,773.2,Credit Card,Address_468,0
+469,2024-06-19 23:47:02,1477,469,Product_469,Clothing,115.53,PayPal,Address_469,0
+470,2024-06-20 08:33:09,1046,470,Product_470,Clothing,84.39,Credit Card,Address_470,0
+471,2024-06-20 17:19:17,1373,471,Product_471,Electronics,730.91,Bank Transfer,Address_471,0
+472,2024-06-21 02:05:24,1518,472,Product_472,Appliances,500.54,Bank Transfer,Address_472,0
+473,2024-06-21 10:51:32,1099,473,Product_473,Books,691.52,PayPal,Address_473,0
+474,2024-06-21 19:37:39,1892,474,Product_474,Clothing,440.48,Bank Transfer,Address_474,0
+475,2024-06-22 04:23:47,1745,475,Product_475,Clothing,253.94,Credit Card,Address_475,0
+476,2024-06-22 13:09:55,1037,476,Product_476,Books,820.91,PayPal,Address_476,0
+477,2024-06-22 21:56:02,1280,477,Product_477,Electronics,801.42,Bank Transfer,Address_477,0
+478,2024-06-23 06:42:10,1349,478,Product_478,Appliances,697.75,Credit Card,Address_478,0
+479,2024-06-23 15:28:17,1497,479,Product_479,Clothing,279.42,Bank Transfer,Address_479,0
+480,2024-06-24 00:14:25,1302,480,Product_480,Electronics,594.33,Bank Transfer,Address_480,0
+481,2024-06-24 09:00:32,1181,481,Product_481,Electronics,367.36,PayPal,Address_481,0
+482,2024-06-24 17:46:40,1607,482,Product_482,Appliances,100.67,Bank Transfer,Address_482,0
+483,2024-06-25 02:32:48,1099,483,Product_483,Appliances,918.14,Credit Card,Address_483,1
+484,2024-06-25 11:18:55,1700,484,Product_484,Appliances,145.45,Bank Transfer,Address_484,0
+485,2024-06-25 20:05:03,1993,485,Product_485,Clothing,950.73,Credit Card,Address_485,0
+486,2024-06-26 04:51:10,1116,486,Product_486,Clothing,451.55,Bank Transfer,Address_486,0
+487,2024-06-26 13:37:18,1191,487,Product_487,Appliances,193.28,PayPal,Address_487,0
+488,2024-06-26 22:23:25,1253,488,Product_488,Books,546.48,Bank Transfer,Address_488,0
+489,2024-06-27 07:09:33,1981,489,Product_489,Appliances,874.22,Bank Transfer,Address_489,1
+490,2024-06-27 15:55:41,1928,490,Product_490,Clothing,734.9,Credit Card,Address_490,0
+491,2024-06-28 00:41:48,1983,491,Product_491,Clothing,808.5,Credit Card,Address_491,0
+492,2024-06-28 09:27:56,1161,492,Product_492,Electronics,662.2,Bank Transfer,Address_492,0
+493,2024-06-28 18:14:03,1256,493,Product_493,Electronics,695.35,Credit Card,Address_493,0
+494,2024-06-29 03:00:11,1323,494,Product_494,Electronics,850.7,Credit Card,Address_494,0
+495,2024-06-29 11:46:18,1128,495,Product_495,Clothing,257.17,Credit Card,Address_495,0
+496,2024-06-29 20:32:26,1018,496,Product_496,Electronics,494.53,PayPal,Address_496,0
+497,2024-06-30 05:18:34,1793,497,Product_497,Appliances,229,Credit Card,Address_497,0
+498,2024-06-30 14:04:41,1735,498,Product_498,Books,987.79,PayPal,Address_498,0
+499,2024-06-30 22:50:49,1566,499,Product_499,Appliances,944.62,PayPal,Address_499,1
+500,2024-07-01 07:36:56,1570,500,Product_500,Electronics,49.03,Bank Transfer,Address_500,0
+501,2024-07-01 16:23:04,1323,501,Product_501,Clothing,708.52,Credit Card,Address_501,0
+502,2024-07-02 01:09:11,1872,502,Product_502,Clothing,926,Credit Card,Address_502,0
+503,2024-07-02 09:55:19,1686,503,Product_503,Clothing,188.77,PayPal,Address_503,0
+504,2024-07-02 18:41:26,1792,504,Product_504,Appliances,572.27,Credit Card,Address_504,0
+505,2024-07-03 03:27:34,1626,505,Product_505,Clothing,916.33,PayPal,Address_505,0
+506,2024-07-03 12:13:42,1288,506,Product_506,Appliances,43.61,Bank Transfer,Address_506,0
+507,2024-07-03 20:59:49,1943,507,Product_507,Appliances,700.45,PayPal,Address_507,1
+508,2024-07-04 05:45:57,1854,508,Product_508,Appliances,304.38,Credit Card,Address_508,0
+509,2024-07-04 14:32:04,1663,509,Product_509,Clothing,925.15,Bank Transfer,Address_509,1
+510,2024-07-04 23:18:12,1962,510,Product_510,Clothing,971.35,Bank Transfer,Address_510,0
+511,2024-07-05 08:04:19,1639,511,Product_511,Books,944.82,Bank Transfer,Address_511,0
+512,2024-07-05 16:50:27,1155,512,Product_512,Appliances,479.47,PayPal,Address_512,0
+513,2024-07-06 01:36:35,1490,513,Product_513,Appliances,863.42,Credit Card,Address_513,0
+514,2024-07-06 10:22:42,1386,514,Product_514,Clothing,846.1,PayPal,Address_514,1
+515,2024-07-06 19:08:50,1986,515,Product_515,Electronics,325.91,Bank Transfer,Address_515,0
+516,2024-07-07 03:54:57,1785,516,Product_516,Electronics,830.63,Credit Card,Address_516,0
+517,2024-07-07 12:41:05,1104,517,Product_517,Clothing,46.64,Bank Transfer,Address_517,0
+518,2024-07-07 21:27:12,1929,518,Product_518,Appliances,600.31,Bank Transfer,Address_518,0
+519,2024-07-08 06:13:20,1393,519,Product_519,Electronics,237.71,PayPal,Address_519,0
+520,2024-07-08 14:59:28,1811,520,Product_520,Books,129.36,Bank Transfer,Address_520,1
+521,2024-07-08 23:45:35,1246,521,Product_521,Appliances,86.18,PayPal,Address_521,0
+522,2024-07-09 08:31:43,1176,522,Product_522,Books,699.33,PayPal,Address_522,0
+523,2024-07-09 17:17:50,1039,523,Product_523,Appliances,346.48,PayPal,Address_523,0
+524,2024-07-10 02:03:58,1477,524,Product_524,Electronics,727.52,Credit Card,Address_524,0
+525,2024-07-10 10:50:05,1682,525,Product_525,Electronics,74.7,Credit Card,Address_525,0
+526,2024-07-10 19:36:13,1759,526,Product_526,Clothing,322.14,Credit Card,Address_526,0
+527,2024-07-11 04:22:21,1538,527,Product_527,Appliances,544.1,Credit Card,Address_527,0
+528,2024-07-11 13:08:28,1867,528,Product_528,Clothing,792.82,PayPal,Address_528,0
+529,2024-07-11 21:54:36,1818,529,Product_529,Clothing,325.56,Credit Card,Address_529,0
+530,2024-07-12 06:40:43,1921,530,Product_530,Clothing,629.63,PayPal,Address_530,0
+531,2024-07-12 15:26:51,1408,531,Product_531,Clothing,887.12,PayPal,Address_531,0
+532,2024-07-13 00:12:58,1525,532,Product_532,Clothing,619.7,Bank Transfer,Address_532,0
+533,2024-07-13 08:59:06,1828,533,Product_533,Appliances,240.63,Bank Transfer,Address_533,0
+534,2024-07-13 17:45:14,1506,534,Product_534,Electronics,34.16,Credit Card,Address_534,0
+535,2024-07-14 02:31:21,1903,535,Product_535,Clothing,871.4,Bank Transfer,Address_535,0
+536,2024-07-14 11:17:29,1825,536,Product_536,Appliances,31.06,Credit Card,Address_536,0
+537,2024-07-14 20:03:36,1036,537,Product_537,Electronics,875.95,Credit Card,Address_537,0
+538,2024-07-15 04:49:44,1685,538,Product_538,Electronics,533.65,Bank Transfer,Address_538,0
+539,2024-07-15 13:35:51,1020,539,Product_539,Electronics,939.68,PayPal,Address_539,0
+540,2024-07-15 22:21:59,1321,540,Product_540,Electronics,800.8,PayPal,Address_540,1
+541,2024-07-16 07:08:06,1776,541,Product_541,Appliances,997.95,PayPal,Address_541,0
+542,2024-07-16 15:54:14,1512,542,Product_542,Electronics,357.2,Credit Card,Address_542,0
+543,2024-07-17 00:40:22,1400,543,Product_543,Appliances,769.52,Credit Card,Address_543,0
+544,2024-07-17 09:26:29,1654,544,Product_544,Appliances,407.91,PayPal,Address_544,0
+545,2024-07-17 18:12:37,1972,545,Product_545,Appliances,485.08,Bank Transfer,Address_545,0
+546,2024-07-18 02:58:44,1883,546,Product_546,Clothing,631.23,Bank Transfer,Address_546,0
+547,2024-07-18 11:44:52,1471,547,Product_547,Electronics,874.94,Bank Transfer,Address_547,0
+548,2024-07-18 20:30:59,1143,548,Product_548,Clothing,984.24,Credit Card,Address_548,0
+549,2024-07-19 05:17:07,1092,549,Product_549,Books,770.59,Credit Card,Address_549,0
+550,2024-07-19 14:03:15,1354,550,Product_550,Appliances,423.59,PayPal,Address_550,0
+551,2024-07-19 22:49:22,1834,551,Product_551,Electronics,427.14,Bank Transfer,Address_551,0
+552,2024-07-20 07:35:30,1800,552,Product_552,Electronics,740.21,Bank Transfer,Address_552,0
+553,2024-07-20 16:21:37,1727,553,Product_553,Clothing,246.39,Bank Transfer,Address_553,0
+554,2024-07-21 01:07:45,1959,554,Product_554,Appliances,119.37,PayPal,Address_554,0
+555,2024-07-21 09:53:52,1854,555,Product_555,Appliances,361.08,Credit Card,Address_555,0
+556,2024-07-21 18:40:00,1051,556,Product_556,Electronics,294.37,Credit Card,Address_556,0
+557,2024-07-22 03:26:08,1665,557,Product_557,Books,303.35,PayPal,Address_557,0
+558,2024-07-22 12:12:15,1698,558,Product_558,Books,241.27,Credit Card,Address_558,0
+559,2024-07-22 20:58:23,1575,559,Product_559,Electronics,51.67,Credit Card,Address_559,0
+560,2024-07-23 05:44:30,1190,560,Product_560,Books,27.7,Credit Card,Address_560,0
+561,2024-07-23 14:30:38,1125,561,Product_561,Electronics,987.85,PayPal,Address_561,0
+562,2024-07-23 23:16:45,1150,562,Product_562,Books,433.5,PayPal,Address_562,0
+563,2024-07-24 08:02:53,1314,563,Product_563,Electronics,390.48,PayPal,Address_563,0
+564,2024-07-24 16:49:01,1570,564,Product_564,Books,682.85,Bank Transfer,Address_564,0
+565,2024-07-25 01:35:08,1342,565,Product_565,Books,226.07,PayPal,Address_565,1
+566,2024-07-25 10:21:16,1305,566,Product_566,Books,950.46,Credit Card,Address_566,0
+567,2024-07-25 19:07:23,1692,567,Product_567,Clothing,788.48,PayPal,Address_567,0
+568,2024-07-26 03:53:31,1682,568,Product_568,Clothing,98.52,PayPal,Address_568,0
+569,2024-07-26 12:39:38,1838,569,Product_569,Books,423.4,PayPal,Address_569,0
+570,2024-07-26 21:25:46,1783,570,Product_570,Clothing,880.33,PayPal,Address_570,1
+571,2024-07-27 06:11:54,1054,571,Product_571,Books,945.28,PayPal,Address_571,0
+572,2024-07-27 14:58:01,1444,572,Product_572,Books,472.73,Bank Transfer,Address_572,0
+573,2024-07-27 23:44:09,1613,573,Product_573,Books,617.28,Credit Card,Address_573,0
+574,2024-07-28 08:30:16,1993,574,Product_574,Clothing,175.36,PayPal,Address_574,0
+575,2024-07-28 17:16:24,1264,575,Product_575,Books,991.26,Credit Card,Address_575,0
+576,2024-07-29 02:02:31,1053,576,Product_576,Appliances,239.35,Credit Card,Address_576,0
+577,2024-07-29 10:48:39,1572,577,Product_577,Appliances,943.3,Credit Card,Address_577,0
+578,2024-07-29 19:34:46,1620,578,Product_578,Clothing,653.15,Credit Card,Address_578,1
+579,2024-07-30 04:20:54,1005,579,Product_579,Electronics,611.66,Credit Card,Address_579,0
+580,2024-07-30 13:07:02,1103,580,Product_580,Books,517.56,Bank Transfer,Address_580,0
+581,2024-07-30 21:53:09,1196,581,Product_581,Books,238.36,Credit Card,Address_581,0
+582,2024-07-31 06:39:17,1774,582,Product_582,Clothing,184.76,Credit Card,Address_582,0
+583,2024-07-31 15:25:24,1877,583,Product_583,Appliances,228.28,Credit Card,Address_583,0
+584,2024-08-01 00:11:32,1992,584,Product_584,Books,194.57,Credit Card,Address_584,0
+585,2024-08-01 08:57:39,1884,585,Product_585,Clothing,781.79,Credit Card,Address_585,0
+586,2024-08-01 17:43:47,1350,586,Product_586,Books,356.62,Bank Transfer,Address_586,0
+587,2024-08-02 02:29:55,1047,587,Product_587,Appliances,67.26,Bank Transfer,Address_587,1
+588,2024-08-02 11:16:02,1867,588,Product_588,Appliances,969.41,Bank Transfer,Address_588,0
+589,2024-08-02 20:02:10,1823,589,Product_589,Appliances,884.95,Bank Transfer,Address_589,0
+590,2024-08-03 04:48:17,1936,590,Product_590,Electronics,928.47,Bank Transfer,Address_590,0
+591,2024-08-03 13:34:25,1820,591,Product_591,Electronics,994.96,Credit Card,Address_591,0
+592,2024-08-03 22:20:32,1656,592,Product_592,Appliances,182.16,Bank Transfer,Address_592,0
+593,2024-08-04 07:06:40,1269,593,Product_593,Clothing,402.28,Credit Card,Address_593,0
+594,2024-08-04 15:52:48,1370,594,Product_594,Electronics,760.66,Credit Card,Address_594,1
+595,2024-08-05 00:38:55,1636,595,Product_595,Books,699.06,PayPal,Address_595,0
+596,2024-08-05 09:25:03,1106,596,Product_596,Appliances,162.36,PayPal,Address_596,1
+597,2024-08-05 18:11:10,1670,597,Product_597,Books,817.67,Credit Card,Address_597,0
+598,2024-08-06 02:57:18,1659,598,Product_598,Appliances,232.2,PayPal,Address_598,0
+599,2024-08-06 11:43:25,1657,599,Product_599,Books,231.58,Bank Transfer,Address_599,0
+600,2024-08-06 20:29:33,1120,600,Product_600,Appliances,541.6,Bank Transfer,Address_600,0
+601,2024-08-07 05:15:41,1831,601,Product_601,Appliances,597.01,Credit Card,Address_601,0
+602,2024-08-07 14:01:48,1787,602,Product_602,Clothing,584.29,Bank Transfer,Address_602,0
+603,2024-08-07 22:47:56,1604,603,Product_603,Books,100.57,Credit Card,Address_603,0
+604,2024-08-08 07:34:03,1058,604,Product_604,Books,878.69,PayPal,Address_604,0
+605,2024-08-08 16:20:11,1951,605,Product_605,Appliances,272.94,Bank Transfer,Address_605,0
+606,2024-08-09 01:06:18,1346,606,Product_606,Clothing,138.22,PayPal,Address_606,0
+607,2024-08-09 09:52:26,1741,607,Product_607,Appliances,889.86,Bank Transfer,Address_607,0
+608,2024-08-09 18:38:34,1474,608,Product_608,Appliances,956.09,Credit Card,Address_608,0
+609,2024-08-10 03:24:41,1117,609,Product_609,Clothing,863.51,Bank Transfer,Address_609,1
+610,2024-08-10 12:10:49,1830,610,Product_610,Books,811.42,Bank Transfer,Address_610,0
+611,2024-08-10 20:56:56,1791,611,Product_611,Clothing,658.69,Credit Card,Address_611,1
+612,2024-08-11 05:43:04,1127,612,Product_612,Books,555.35,Bank Transfer,Address_612,0
+613,2024-08-11 14:29:11,1393,613,Product_613,Books,96.12,Bank Transfer,Address_613,0
+614,2024-08-11 23:15:19,1908,614,Product_614,Electronics,414.37,Credit Card,Address_614,0
+615,2024-08-12 08:01:26,1641,615,Product_615,Books,378.96,PayPal,Address_615,0
+616,2024-08-12 16:47:34,1058,616,Product_616,Electronics,267.16,Credit Card,Address_616,0
+617,2024-08-13 01:33:42,1634,617,Product_617,Electronics,726.19,Bank Transfer,Address_617,0
+618,2024-08-13 10:19:49,1513,618,Product_618,Electronics,500.92,Credit Card,Address_618,0
+619,2024-08-13 19:05:57,1751,619,Product_619,Books,90.24,PayPal,Address_619,0
+620,2024-08-14 03:52:04,1802,620,Product_620,Clothing,227.98,Credit Card,Address_620,0
+621,2024-08-14 12:38:12,1096,621,Product_621,Books,686.43,PayPal,Address_621,0
+622,2024-08-14 21:24:19,1638,622,Product_622,Clothing,85.37,Bank Transfer,Address_622,0
+623,2024-08-15 06:10:27,1118,623,Product_623,Clothing,852.69,PayPal,Address_623,0
+624,2024-08-15 14:56:35,1560,624,Product_624,Appliances,500.2,Credit Card,Address_624,0
+625,2024-08-15 23:42:42,1601,625,Product_625,Clothing,485.78,Credit Card,Address_625,0
+626,2024-08-16 08:28:50,1488,626,Product_626,Appliances,596.48,PayPal,Address_626,0
+627,2024-08-16 17:14:57,1237,627,Product_627,Appliances,826.43,PayPal,Address_627,0
+628,2024-08-17 02:01:05,1885,628,Product_628,Electronics,354.33,Credit Card,Address_628,0
+629,2024-08-17 10:47:12,1897,629,Product_629,Appliances,681.24,PayPal,Address_629,0
+630,2024-08-17 19:33:20,1272,630,Product_630,Electronics,570.07,Bank Transfer,Address_630,0
+631,2024-08-18 04:19:28,1189,631,Product_631,Appliances,274.36,Bank Transfer,Address_631,0
+632,2024-08-18 13:05:35,1999,632,Product_632,Appliances,879.84,Credit Card,Address_632,0
+633,2024-08-18 21:51:43,1704,633,Product_633,Appliances,799.45,PayPal,Address_633,0
+634,2024-08-19 06:37:50,1447,634,Product_634,Electronics,661.87,PayPal,Address_634,0
+635,2024-08-19 15:23:58,1581,635,Product_635,Books,852.08,Bank Transfer,Address_635,0
+636,2024-08-20 00:10:05,1790,636,Product_636,Electronics,868.62,Credit Card,Address_636,0
+637,2024-08-20 08:56:13,1861,637,Product_637,Clothing,711.28,PayPal,Address_637,0
+638,2024-08-20 17:42:21,1247,638,Product_638,Electronics,838.64,Credit Card,Address_638,0
+639,2024-08-21 02:28:28,1963,639,Product_639,Electronics,700.5,PayPal,Address_639,0
+640,2024-08-21 11:14:36,1076,640,Product_640,Appliances,683.34,Credit Card,Address_640,0
+641,2024-08-21 20:00:43,1154,641,Product_641,Clothing,622.43,Bank Transfer,Address_641,0
+642,2024-08-22 04:46:51,1656,642,Product_642,Clothing,755.19,Credit Card,Address_642,0
+643,2024-08-22 13:32:58,1435,643,Product_643,Appliances,167.02,Bank Transfer,Address_643,0
+644,2024-08-22 22:19:06,1997,644,Product_644,Books,882.06,Credit Card,Address_644,0
+645,2024-08-23 07:05:14,1086,645,Product_645,Appliances,873.13,Credit Card,Address_645,0
+646,2024-08-23 15:51:21,1697,646,Product_646,Books,38.95,Credit Card,Address_646,0
+647,2024-08-24 00:37:29,1285,647,Product_647,Clothing,827.56,Bank Transfer,Address_647,0
+648,2024-08-24 09:23:36,1974,648,Product_648,Appliances,137.58,Bank Transfer,Address_648,0
+649,2024-08-24 18:09:44,1220,649,Product_649,Appliances,341.77,Bank Transfer,Address_649,0
+650,2024-08-25 02:55:51,1069,650,Product_650,Appliances,746.07,PayPal,Address_650,0
+651,2024-08-25 11:41:59,1047,651,Product_651,Clothing,169.15,Credit Card,Address_651,0
+652,2024-08-25 20:28:06,1094,652,Product_652,Clothing,819.79,Bank Transfer,Address_652,1
+653,2024-08-26 05:14:14,1750,653,Product_653,Appliances,833.81,PayPal,Address_653,0
+654,2024-08-26 14:00:22,1958,654,Product_654,Electronics,512.39,PayPal,Address_654,0
+655,2024-08-26 22:46:29,1453,655,Product_655,Electronics,16.32,Bank Transfer,Address_655,0
+656,2024-08-27 07:32:37,1204,656,Product_656,Books,294.17,Bank Transfer,Address_656,0
+657,2024-08-27 16:18:44,1912,657,Product_657,Appliances,620.76,Credit Card,Address_657,0
+658,2024-08-28 01:04:52,1218,658,Product_658,Appliances,981.37,PayPal,Address_658,0
+659,2024-08-28 09:50:59,1474,659,Product_659,Electronics,635.5,Bank Transfer,Address_659,0
+660,2024-08-28 18:37:07,1432,660,Product_660,Books,267.21,Credit Card,Address_660,0
+661,2024-08-29 03:23:15,1341,661,Product_661,Appliances,637.67,Bank Transfer,Address_661,0
+662,2024-08-29 12:09:22,1551,662,Product_662,Electronics,544.59,Bank Transfer,Address_662,0
+663,2024-08-29 20:55:30,1612,663,Product_663,Books,782.05,Bank Transfer,Address_663,0
+664,2024-08-30 05:41:37,1289,664,Product_664,Electronics,115.91,Credit Card,Address_664,0
+665,2024-08-30 14:27:45,1254,665,Product_665,Clothing,763.42,Credit Card,Address_665,0
+666,2024-08-30 23:13:52,1734,666,Product_666,Appliances,545.85,Bank Transfer,Address_666,0
+667,2024-08-31 08:00:00,1357,667,Product_667,Books,963.36,Bank Transfer,Address_667,0
+668,2024-08-31 16:46:08,1023,668,Product_668,Clothing,348.45,Credit Card,Address_668,0
+669,2024-09-01 01:32:15,1762,669,Product_669,Books,636.3,Bank Transfer,Address_669,0
+670,2024-09-01 10:18:23,1522,670,Product_670,Books,932.71,Credit Card,Address_670,0
+671,2024-09-01 19:04:30,1758,671,Product_671,Books,111.48,Credit Card,Address_671,0
+672,2024-09-02 03:50:38,1837,672,Product_672,Clothing,937.86,Credit Card,Address_672,1
+673,2024-09-02 12:36:45,1100,673,Product_673,Electronics,691.01,PayPal,Address_673,0
+674,2024-09-02 21:22:53,1802,674,Product_674,Clothing,77.16,Credit Card,Address_674,0
+675,2024-09-03 06:09:01,1180,675,Product_675,Appliances,307.95,PayPal,Address_675,0
+676,2024-09-03 14:55:08,1223,676,Product_676,Electronics,711.09,PayPal,Address_676,0
+677,2024-09-03 23:41:16,1906,677,Product_677,Electronics,76.68,Bank Transfer,Address_677,0
+678,2024-09-04 08:27:23,1762,678,Product_678,Clothing,586.35,PayPal,Address_678,1
+679,2024-09-04 17:13:31,1659,679,Product_679,Electronics,352.42,Bank Transfer,Address_679,0
+680,2024-09-05 01:59:38,1442,680,Product_680,Electronics,624.71,Bank Transfer,Address_680,0
+681,2024-09-05 10:45:46,1608,681,Product_681,Electronics,55.28,Credit Card,Address_681,0
+682,2024-09-05 19:31:54,1769,682,Product_682,Books,872.82,Credit Card,Address_682,0
+683,2024-09-06 04:18:01,1325,683,Product_683,Clothing,973.75,Bank Transfer,Address_683,0
+684,2024-09-06 13:04:09,1516,684,Product_684,Electronics,969.19,Credit Card,Address_684,0
+685,2024-09-06 21:50:16,1016,685,Product_685,Appliances,752.16,Bank Transfer,Address_685,0
+686,2024-09-07 06:36:24,1792,686,Product_686,Clothing,138.79,Credit Card,Address_686,0
+687,2024-09-07 15:22:31,1336,687,Product_687,Books,760.68,PayPal,Address_687,1
+688,2024-09-08 00:08:39,1759,688,Product_688,Clothing,34.34,Bank Transfer,Address_688,0
+689,2024-09-08 08:54:46,1258,689,Product_689,Books,31.9,Bank Transfer,Address_689,0
+690,2024-09-08 17:40:54,1497,690,Product_690,Electronics,330.37,PayPal,Address_690,0
+691,2024-09-09 02:27:02,1988,691,Product_691,Electronics,493.76,Credit Card,Address_691,0
+692,2024-09-09 11:13:09,1896,692,Product_692,Electronics,772.7,PayPal,Address_692,1
+693,2024-09-09 19:59:17,1160,693,Product_693,Electronics,686.46,PayPal,Address_693,0
+694,2024-09-10 04:45:24,1475,694,Product_694,Electronics,451.44,Bank Transfer,Address_694,0
+695,2024-09-10 13:31:32,1852,695,Product_695,Appliances,280.89,PayPal,Address_695,0
+696,2024-09-10 22:17:39,1664,696,Product_696,Appliances,997.15,Credit Card,Address_696,1
+697,2024-09-11 07:03:47,1908,697,Product_697,Books,431.92,PayPal,Address_697,0
+698,2024-09-11 15:49:55,1690,698,Product_698,Books,456.87,Credit Card,Address_698,0
+699,2024-09-12 00:36:02,1675,699,Product_699,Electronics,171.99,Credit Card,Address_699,0
+700,2024-09-12 09:22:10,1380,700,Product_700,Appliances,796.86,PayPal,Address_700,1
+701,2024-09-12 18:08:17,1545,701,Product_701,Clothing,696.75,Credit Card,Address_701,0
+702,2024-09-13 02:54:25,1929,702,Product_702,Books,228.56,Credit Card,Address_702,0
+703,2024-09-13 11:40:32,1957,703,Product_703,Appliances,91.56,Credit Card,Address_703,0
+704,2024-09-13 20:26:40,1691,704,Product_704,Books,683.69,Credit Card,Address_704,0
+705,2024-09-14 05:12:48,1427,705,Product_705,Clothing,657.97,Bank Transfer,Address_705,0
+706,2024-09-14 13:58:55,1613,706,Product_706,Electronics,280.53,PayPal,Address_706,0
+707,2024-09-14 22:45:03,1268,707,Product_707,Electronics,951.35,Credit Card,Address_707,0
+708,2024-09-15 07:31:10,1835,708,Product_708,Appliances,159.55,Credit Card,Address_708,0
+709,2024-09-15 16:17:18,1577,709,Product_709,Appliances,438.01,Bank Transfer,Address_709,0
+710,2024-09-16 01:03:25,1417,710,Product_710,Clothing,944.18,Credit Card,Address_710,0
+711,2024-09-16 09:49:33,1168,711,Product_711,Electronics,425.53,Credit Card,Address_711,0
+712,2024-09-16 18:35:41,1842,712,Product_712,Appliances,642.14,PayPal,Address_712,0
+713,2024-09-17 03:21:48,1043,713,Product_713,Appliances,403.62,Bank Transfer,Address_713,0
+714,2024-09-17 12:07:56,1556,714,Product_714,Electronics,281.47,Bank Transfer,Address_714,0
+715,2024-09-17 20:54:03,1285,715,Product_715,Electronics,984.14,Bank Transfer,Address_715,0
+716,2024-09-18 05:40:11,1397,716,Product_716,Clothing,415.24,PayPal,Address_716,0
+717,2024-09-18 14:26:18,1012,717,Product_717,Clothing,895.16,Credit Card,Address_717,0
+718,2024-09-18 23:12:26,1607,718,Product_718,Electronics,237.66,Credit Card,Address_718,0
+719,2024-09-19 07:58:34,1302,719,Product_719,Clothing,220.97,Bank Transfer,Address_719,1
+720,2024-09-19 16:44:41,1898,720,Product_720,Books,40.82,Credit Card,Address_720,0
+721,2024-09-20 01:30:49,1253,721,Product_721,Books,655.15,Credit Card,Address_721,0
+722,2024-09-20 10:16:56,1499,722,Product_722,Clothing,374.84,PayPal,Address_722,0
+723,2024-09-20 19:03:04,1754,723,Product_723,Appliances,865.71,Bank Transfer,Address_723,0
+724,2024-09-21 03:49:11,1035,724,Product_724,Appliances,478.48,Credit Card,Address_724,0
+725,2024-09-21 12:35:19,1727,725,Product_725,Clothing,968.51,Credit Card,Address_725,0
+726,2024-09-21 21:21:26,1849,726,Product_726,Books,193.67,Credit Card,Address_726,0
+727,2024-09-22 06:07:34,1090,727,Product_727,Clothing,869.94,Credit Card,Address_727,0
+728,2024-09-22 14:53:42,1776,728,Product_728,Electronics,778.83,Bank Transfer,Address_728,0
+729,2024-09-22 23:39:49,1605,729,Product_729,Clothing,773.21,Bank Transfer,Address_729,0
+730,2024-09-23 08:25:57,1922,730,Product_730,Electronics,846.34,PayPal,Address_730,1
+731,2024-09-23 17:12:04,1970,731,Product_731,Clothing,763.41,Bank Transfer,Address_731,0
+732,2024-09-24 01:58:12,1602,732,Product_732,Books,629.96,Bank Transfer,Address_732,0
+733,2024-09-24 10:44:19,1418,733,Product_733,Clothing,139.93,PayPal,Address_733,0
+734,2024-09-24 19:30:27,1115,734,Product_734,Appliances,42.2,PayPal,Address_734,0
+735,2024-09-25 04:16:35,1617,735,Product_735,Clothing,921.64,Credit Card,Address_735,0
+736,2024-09-25 13:02:42,1903,736,Product_736,Electronics,620.48,PayPal,Address_736,0
+737,2024-09-25 21:48:50,1196,737,Product_737,Clothing,798.57,PayPal,Address_737,0
+738,2024-09-26 06:34:57,1826,738,Product_738,Electronics,486.71,PayPal,Address_738,1
+739,2024-09-26 15:21:05,1501,739,Product_739,Clothing,126.14,Credit Card,Address_739,0
+740,2024-09-27 00:07:12,1626,740,Product_740,Appliances,133.93,Bank Transfer,Address_740,0
+741,2024-09-27 08:53:20,1493,741,Product_741,Books,688.71,PayPal,Address_741,0
+742,2024-09-27 17:39:28,1075,742,Product_742,Appliances,436,PayPal,Address_742,0
+743,2024-09-28 02:25:35,1413,743,Product_743,Electronics,208.52,Bank Transfer,Address_743,0
+744,2024-09-28 11:11:43,1376,744,Product_744,Clothing,496.68,PayPal,Address_744,0
+745,2024-09-28 19:57:50,1420,745,Product_745,Appliances,73.57,PayPal,Address_745,0
+746,2024-09-29 04:43:58,1729,746,Product_746,Appliances,586.15,Bank Transfer,Address_746,0
+747,2024-09-29 13:30:05,1277,747,Product_747,Books,276.3,PayPal,Address_747,0
+748,2024-09-29 22:16:13,1761,748,Product_748,Books,799.58,PayPal,Address_748,0
+749,2024-09-30 07:02:21,1676,749,Product_749,Electronics,317.26,PayPal,Address_749,0
+750,2024-09-30 15:48:28,1394,750,Product_750,Books,460.67,Credit Card,Address_750,0
+751,2024-10-01 00:34:36,1869,751,Product_751,Appliances,21.5,PayPal,Address_751,0
+752,2024-10-01 09:20:43,1457,752,Product_752,Electronics,81.72,Bank Transfer,Address_752,0
+753,2024-10-01 18:06:51,1920,753,Product_753,Books,398.57,Credit Card,Address_753,0
+754,2024-10-02 02:52:58,1192,754,Product_754,Clothing,485.14,PayPal,Address_754,0
+755,2024-10-02 11:39:06,1739,755,Product_755,Clothing,604.02,Bank Transfer,Address_755,0
+756,2024-10-02 20:25:14,1689,756,Product_756,Electronics,298.75,Bank Transfer,Address_756,0
+757,2024-10-03 05:11:21,1099,757,Product_757,Appliances,698.03,Credit Card,Address_757,0
+758,2024-10-03 13:57:29,1548,758,Product_758,Appliances,861.52,Bank Transfer,Address_758,0
+759,2024-10-03 22:43:36,1978,759,Product_759,Electronics,782.05,Credit Card,Address_759,0
+760,2024-10-04 07:29:44,1999,760,Product_760,Electronics,49.22,Credit Card,Address_760,0
+761,2024-10-04 16:15:51,1096,761,Product_761,Electronics,485.7,Credit Card,Address_761,1
+762,2024-10-05 01:01:59,1664,762,Product_762,Electronics,113.88,Bank Transfer,Address_762,0
+763,2024-10-05 09:48:06,1663,763,Product_763,Electronics,249.62,Credit Card,Address_763,0
+764,2024-10-05 18:34:14,1190,764,Product_764,Clothing,986.8,Credit Card,Address_764,0
+765,2024-10-06 03:20:22,1736,765,Product_765,Books,151.07,PayPal,Address_765,0
+766,2024-10-06 12:06:29,1037,766,Product_766,Books,503.9,Credit Card,Address_766,0
+767,2024-10-06 20:52:37,1780,767,Product_767,Appliances,621.97,Credit Card,Address_767,0
+768,2024-10-07 05:38:44,1369,768,Product_768,Books,705.44,PayPal,Address_768,0
+769,2024-10-07 14:24:52,1695,769,Product_769,Books,564.05,PayPal,Address_769,0
+770,2024-10-07 23:10:59,1525,770,Product_770,Books,19.67,PayPal,Address_770,0
+771,2024-10-08 07:57:07,1279,771,Product_771,Appliances,333.2,Bank Transfer,Address_771,0
+772,2024-10-08 16:43:15,1217,772,Product_772,Clothing,522.53,Bank Transfer,Address_772,0
+773,2024-10-09 01:29:22,1867,773,Product_773,Clothing,96.99,Credit Card,Address_773,1
+774,2024-10-09 10:15:30,1873,774,Product_774,Clothing,357.12,PayPal,Address_774,0
+775,2024-10-09 19:01:37,1798,775,Product_775,Appliances,42.87,Bank Transfer,Address_775,0
+776,2024-10-10 03:47:45,1273,776,Product_776,Appliances,87.79,Credit Card,Address_776,0
+777,2024-10-10 12:33:52,1881,777,Product_777,Clothing,402.95,Credit Card,Address_777,0
+778,2024-10-10 21:20:00,1062,778,Product_778,Appliances,141.39,PayPal,Address_778,0
+779,2024-10-11 06:06:08,1596,779,Product_779,Clothing,571.87,Credit Card,Address_779,0
+780,2024-10-11 14:52:15,1880,780,Product_780,Books,692.57,Bank Transfer,Address_780,0
+781,2024-10-11 23:38:23,1729,781,Product_781,Clothing,802.58,PayPal,Address_781,0
+782,2024-10-12 08:24:30,1342,782,Product_782,Books,208.15,Credit Card,Address_782,0
+783,2024-10-12 17:10:38,1397,783,Product_783,Books,175.81,Bank Transfer,Address_783,0
+784,2024-10-13 01:56:45,1699,784,Product_784,Clothing,113.52,Credit Card,Address_784,0
+785,2024-10-13 10:42:53,1019,785,Product_785,Books,640.07,PayPal,Address_785,0
+786,2024-10-13 19:29:01,1177,786,Product_786,Electronics,709.41,Bank Transfer,Address_786,0
+787,2024-10-14 04:15:08,1612,787,Product_787,Appliances,41.27,PayPal,Address_787,0
+788,2024-10-14 13:01:16,1396,788,Product_788,Books,936.85,Bank Transfer,Address_788,0
+789,2024-10-14 21:47:23,1445,789,Product_789,Clothing,61.45,Credit Card,Address_789,0
+790,2024-10-15 06:33:31,1233,790,Product_790,Clothing,545.88,Credit Card,Address_790,0
+791,2024-10-15 15:19:38,1915,791,Product_791,Clothing,711.97,PayPal,Address_791,1
+792,2024-10-16 00:05:46,1076,792,Product_792,Electronics,872.26,Credit Card,Address_792,0
+793,2024-10-16 08:51:54,1265,793,Product_793,Clothing,716.95,PayPal,Address_793,0
+794,2024-10-16 17:38:01,1455,794,Product_794,Clothing,803.71,Bank Transfer,Address_794,0
+795,2024-10-17 02:24:09,1796,795,Product_795,Appliances,346.06,Credit Card,Address_795,0
+796,2024-10-17 11:10:16,1718,796,Product_796,Appliances,816.68,Credit Card,Address_796,0
+797,2024-10-17 19:56:24,1735,797,Product_797,Books,89.31,PayPal,Address_797,0
+798,2024-10-18 04:42:31,1384,798,Product_798,Clothing,895.87,Bank Transfer,Address_798,0
+799,2024-10-18 13:28:39,1564,799,Product_799,Appliances,552.12,PayPal,Address_799,0
+800,2024-10-18 22:14:46,1851,800,Product_800,Books,819.12,Bank Transfer,Address_800,0
+801,2024-10-19 07:00:54,1506,801,Product_801,Appliances,457.8,Bank Transfer,Address_801,1
+802,2024-10-19 15:47:02,1367,802,Product_802,Books,647.14,PayPal,Address_802,0
+803,2024-10-20 00:33:09,1144,803,Product_803,Appliances,531.14,Credit Card,Address_803,0
+804,2024-10-20 09:19:17,1885,804,Product_804,Electronics,734.27,Bank Transfer,Address_804,0
+805,2024-10-20 18:05:24,1069,805,Product_805,Clothing,90.81,PayPal,Address_805,0
+806,2024-10-21 02:51:32,1099,806,Product_806,Appliances,69.75,Bank Transfer,Address_806,0
+807,2024-10-21 11:37:39,1396,807,Product_807,Books,254.63,PayPal,Address_807,1
+808,2024-10-21 20:23:47,1025,808,Product_808,Electronics,167.95,PayPal,Address_808,0
+809,2024-10-22 05:09:55,1948,809,Product_809,Clothing,873.07,Credit Card,Address_809,0
+810,2024-10-22 13:56:02,1891,810,Product_810,Appliances,227.02,Bank Transfer,Address_810,0
+811,2024-10-22 22:42:10,1469,811,Product_811,Appliances,976.11,PayPal,Address_811,0
+812,2024-10-23 07:28:17,1484,812,Product_812,Clothing,343.53,PayPal,Address_812,1
+813,2024-10-23 16:14:25,1565,813,Product_813,Electronics,190.3,PayPal,Address_813,0
+814,2024-10-24 01:00:32,1151,814,Product_814,Clothing,791.8,Credit Card,Address_814,0
+815,2024-10-24 09:46:40,1144,815,Product_815,Electronics,662.12,Credit Card,Address_815,0
+816,2024-10-24 18:32:48,1569,816,Product_816,Clothing,503.21,Credit Card,Address_816,0
+817,2024-10-25 03:18:55,1039,817,Product_817,Electronics,559.81,Credit Card,Address_817,0
+818,2024-10-25 12:05:03,1109,818,Product_818,Clothing,722.01,PayPal,Address_818,0
+819,2024-10-25 20:51:10,1693,819,Product_819,Books,236.17,Credit Card,Address_819,0
+820,2024-10-26 05:37:18,1042,820,Product_820,Appliances,996.37,Bank Transfer,Address_820,0
+821,2024-10-26 14:23:25,1186,821,Product_821,Books,975.05,PayPal,Address_821,0
+822,2024-10-26 23:09:33,1935,822,Product_822,Clothing,653.82,Credit Card,Address_822,0
+823,2024-10-27 07:55:41,1398,823,Product_823,Electronics,207.55,Bank Transfer,Address_823,0
+824,2024-10-27 16:41:48,1223,824,Product_824,Books,683.43,Bank Transfer,Address_824,0
+825,2024-10-28 01:27:56,1634,825,Product_825,Books,81.48,Bank Transfer,Address_825,0
+826,2024-10-28 10:14:03,1133,826,Product_826,Books,40.35,Bank Transfer,Address_826,0
+827,2024-10-28 19:00:11,1163,827,Product_827,Electronics,265.11,PayPal,Address_827,0
+828,2024-10-29 03:46:18,1215,828,Product_828,Electronics,468,Bank Transfer,Address_828,0
+829,2024-10-29 12:32:26,1733,829,Product_829,Clothing,869.59,Bank Transfer,Address_829,0
+830,2024-10-29 21:18:34,1235,830,Product_830,Books,729.9,PayPal,Address_830,0
+831,2024-10-30 06:04:41,1843,831,Product_831,Clothing,745.28,Credit Card,Address_831,1
+832,2024-10-30 14:50:49,1658,832,Product_832,Appliances,431.24,Credit Card,Address_832,0
+833,2024-10-30 23:36:56,1751,833,Product_833,Books,352.48,Credit Card,Address_833,0
+834,2024-10-31 08:23:04,1588,834,Product_834,Clothing,377.33,PayPal,Address_834,0
+835,2024-10-31 17:09:11,1009,835,Product_835,Appliances,987.77,Bank Transfer,Address_835,0
+836,2024-11-01 01:55:19,1074,836,Product_836,Books,49.71,Credit Card,Address_836,0
+837,2024-11-01 10:41:26,1954,837,Product_837,Electronics,868.36,Bank Transfer,Address_837,0
+838,2024-11-01 19:27:34,1492,838,Product_838,Appliances,582.89,Credit Card,Address_838,1
+839,2024-11-02 04:13:42,1913,839,Product_839,Electronics,444.23,Bank Transfer,Address_839,0
+840,2024-11-02 12:59:49,1253,840,Product_840,Electronics,728.01,PayPal,Address_840,0
+841,2024-11-02 21:45:57,1230,841,Product_841,Electronics,491.8,PayPal,Address_841,0
+842,2024-11-03 06:32:04,1519,842,Product_842,Books,874.69,Credit Card,Address_842,0
+843,2024-11-03 15:18:12,1174,843,Product_843,Clothing,901.69,PayPal,Address_843,1
+844,2024-11-04 00:04:19,1653,844,Product_844,Clothing,427.5,Credit Card,Address_844,0
+845,2024-11-04 08:50:27,1168,845,Product_845,Clothing,284.06,PayPal,Address_845,0
+846,2024-11-04 17:36:35,1170,846,Product_846,Electronics,596.43,Bank Transfer,Address_846,0
+847,2024-11-05 02:22:42,1393,847,Product_847,Books,913.24,PayPal,Address_847,0
+848,2024-11-05 11:08:50,1946,848,Product_848,Electronics,218.56,PayPal,Address_848,0
+849,2024-11-05 19:54:57,1795,849,Product_849,Books,626.74,Credit Card,Address_849,0
+850,2024-11-06 04:41:05,1634,850,Product_850,Appliances,635.24,Credit Card,Address_850,0
+851,2024-11-06 13:27:12,1194,851,Product_851,Clothing,735.78,PayPal,Address_851,0
+852,2024-11-06 22:13:20,1517,852,Product_852,Appliances,140.25,Bank Transfer,Address_852,0
+853,2024-11-07 06:59:28,1029,853,Product_853,Books,718.67,PayPal,Address_853,0
+854,2024-11-07 15:45:35,1165,854,Product_854,Books,909.94,PayPal,Address_854,0
+855,2024-11-08 00:31:43,1422,855,Product_855,Books,187.89,Credit Card,Address_855,0
+856,2024-11-08 09:17:50,1339,856,Product_856,Electronics,245.17,PayPal,Address_856,0
+857,2024-11-08 18:03:58,1648,857,Product_857,Books,971.68,PayPal,Address_857,0
+858,2024-11-09 02:50:05,1496,858,Product_858,Appliances,189.17,Bank Transfer,Address_858,0
+859,2024-11-09 11:36:13,1365,859,Product_859,Appliances,855.84,PayPal,Address_859,0
+860,2024-11-09 20:22:21,1833,860,Product_860,Books,497.36,PayPal,Address_860,0
+861,2024-11-10 05:08:28,1342,861,Product_861,Books,254.76,PayPal,Address_861,0
+862,2024-11-10 13:54:36,1500,862,Product_862,Electronics,872.04,PayPal,Address_862,0
+863,2024-11-10 22:40:43,1657,863,Product_863,Electronics,450.85,Credit Card,Address_863,0
+864,2024-11-11 07:26:51,1511,864,Product_864,Books,519.67,PayPal,Address_864,0
+865,2024-11-11 16:12:58,1327,865,Product_865,Books,365.64,Credit Card,Address_865,0
+866,2024-11-12 00:59:06,1217,866,Product_866,Clothing,597.02,Credit Card,Address_866,0
+867,2024-11-12 09:45:14,1301,867,Product_867,Books,171.89,Credit Card,Address_867,0
+868,2024-11-12 18:31:21,1132,868,Product_868,Appliances,397.17,Bank Transfer,Address_868,0
+869,2024-11-13 03:17:29,1804,869,Product_869,Books,969.72,PayPal,Address_869,1
+870,2024-11-13 12:03:36,1070,870,Product_870,Appliances,265.55,Credit Card,Address_870,0
+871,2024-11-13 20:49:44,1252,871,Product_871,Electronics,660.17,Credit Card,Address_871,0
+872,2024-11-14 05:35:51,1415,872,Product_872,Clothing,331.94,PayPal,Address_872,0
+873,2024-11-14 14:21:59,1787,873,Product_873,Electronics,775.74,Credit Card,Address_873,0
+874,2024-11-14 23:08:06,1445,874,Product_874,Appliances,139.56,Credit Card,Address_874,0
+875,2024-11-15 07:54:14,1876,875,Product_875,Books,970.12,PayPal,Address_875,0
+876,2024-11-15 16:40:22,1182,876,Product_876,Electronics,459.25,Bank Transfer,Address_876,0
+877,2024-11-16 01:26:29,1167,877,Product_877,Appliances,243.69,PayPal,Address_877,0
+878,2024-11-16 10:12:37,1091,878,Product_878,Books,82.76,Bank Transfer,Address_878,0
+879,2024-11-16 18:58:44,1714,879,Product_879,Books,178.06,PayPal,Address_879,0
+880,2024-11-17 03:44:52,1858,880,Product_880,Electronics,524.58,Credit Card,Address_880,0
+881,2024-11-17 12:30:59,1531,881,Product_881,Electronics,343.63,Credit Card,Address_881,0
+882,2024-11-17 21:17:07,1039,882,Product_882,Clothing,830.59,PayPal,Address_882,0
+883,2024-11-18 06:03:15,1126,883,Product_883,Electronics,436.58,PayPal,Address_883,0
+884,2024-11-18 14:49:22,1451,884,Product_884,Books,256.23,PayPal,Address_884,0
+885,2024-11-18 23:35:30,1173,885,Product_885,Appliances,620.97,Credit Card,Address_885,0
+886,2024-11-19 08:21:37,1653,886,Product_886,Electronics,709.71,PayPal,Address_886,0
+887,2024-11-19 17:07:45,1754,887,Product_887,Books,175.37,Bank Transfer,Address_887,0
+888,2024-11-20 01:53:52,1220,888,Product_888,Books,175.94,Credit Card,Address_888,0
+889,2024-11-20 10:40:00,1638,889,Product_889,Books,46.3,Bank Transfer,Address_889,0
+890,2024-11-20 19:26:08,1058,890,Product_890,Appliances,739.04,Credit Card,Address_890,0
+891,2024-11-21 04:12:15,1660,891,Product_891,Clothing,667.17,PayPal,Address_891,0
+892,2024-11-21 12:58:23,1476,892,Product_892,Appliances,479.88,Credit Card,Address_892,0
+893,2024-11-21 21:44:30,1456,893,Product_893,Clothing,845.73,Bank Transfer,Address_893,0
+894,2024-11-22 06:30:38,1829,894,Product_894,Electronics,807.61,Credit Card,Address_894,0
+895,2024-11-22 15:16:45,1895,895,Product_895,Books,589.5,PayPal,Address_895,1
+896,2024-11-23 00:02:53,1361,896,Product_896,Appliances,869.59,Bank Transfer,Address_896,0
+897,2024-11-23 08:49:01,1935,897,Product_897,Appliances,213.78,Credit Card,Address_897,0
+898,2024-11-23 17:35:08,1001,898,Product_898,Electronics,120.8,PayPal,Address_898,0
+899,2024-11-24 02:21:16,1387,899,Product_899,Appliances,277.05,PayPal,Address_899,0
+900,2024-11-24 11:07:23,1973,900,Product_900,Books,66.52,Credit Card,Address_900,0
+901,2024-11-24 19:53:31,1348,901,Product_901,Clothing,535.86,Credit Card,Address_901,0
+902,2024-11-25 04:39:38,1190,902,Product_902,Books,937.24,Credit Card,Address_902,1
+903,2024-11-25 13:25:46,1505,903,Product_903,Books,48.95,Credit Card,Address_903,0
+904,2024-11-25 22:11:54,1191,904,Product_904,Appliances,130.89,PayPal,Address_904,0
+905,2024-11-26 06:58:01,1508,905,Product_905,Clothing,457.68,Bank Transfer,Address_905,0
+906,2024-11-26 15:44:09,1369,906,Product_906,Clothing,934.54,Bank Transfer,Address_906,0
+907,2024-11-27 00:30:16,1409,907,Product_907,Electronics,322.99,Credit Card,Address_907,0
+908,2024-11-27 09:16:24,1824,908,Product_908,Appliances,512.16,PayPal,Address_908,0
+909,2024-11-27 18:02:31,1929,909,Product_909,Electronics,51.16,PayPal,Address_909,0
+910,2024-11-28 02:48:39,1934,910,Product_910,Electronics,156.86,Credit Card,Address_910,0
+911,2024-11-28 11:34:46,1117,911,Product_911,Electronics,986.76,Bank Transfer,Address_911,0
+912,2024-11-28 20:20:54,1134,912,Product_912,Electronics,965.47,PayPal,Address_912,1
+913,2024-11-29 05:07:02,1058,913,Product_913,Appliances,14.89,PayPal,Address_913,0
+914,2024-11-29 13:53:09,1556,914,Product_914,Electronics,952.29,Bank Transfer,Address_914,1
+915,2024-11-29 22:39:17,1685,915,Product_915,Appliances,642.73,Bank Transfer,Address_915,0
+916,2024-11-30 07:25:24,1672,916,Product_916,Books,869.24,Bank Transfer,Address_916,0
+917,2024-11-30 16:11:32,1173,917,Product_917,Books,460.19,Credit Card,Address_917,0
+918,2024-12-01 00:57:39,1829,918,Product_918,Clothing,520.44,PayPal,Address_918,0
+919,2024-12-01 09:43:47,1815,919,Product_919,Electronics,493.96,Bank Transfer,Address_919,1
+920,2024-12-01 18:29:55,1149,920,Product_920,Clothing,670.2,PayPal,Address_920,0
+921,2024-12-02 03:16:02,1080,921,Product_921,Appliances,148.25,PayPal,Address_921,1
+922,2024-12-02 12:02:10,1886,922,Product_922,Electronics,39.67,PayPal,Address_922,0
+923,2024-12-02 20:48:17,1213,923,Product_923,Clothing,314.85,Credit Card,Address_923,0
+924,2024-12-03 05:34:25,1203,924,Product_924,Clothing,707.63,PayPal,Address_924,0
+925,2024-12-03 14:20:32,1764,925,Product_925,Clothing,209.83,Credit Card,Address_925,0
+926,2024-12-03 23:06:40,1229,926,Product_926,Appliances,676.7,Bank Transfer,Address_926,0
+927,2024-12-04 07:52:48,1676,927,Product_927,Clothing,970.21,Credit Card,Address_927,0
+928,2024-12-04 16:38:55,1227,928,Product_928,Clothing,102.96,Credit Card,Address_928,0
+929,2024-12-05 01:25:03,1659,929,Product_929,Electronics,675.88,Credit Card,Address_929,0
+930,2024-12-05 10:11:10,1532,930,Product_930,Clothing,449.31,PayPal,Address_930,0
+931,2024-12-05 18:57:18,1441,931,Product_931,Appliances,869.46,Credit Card,Address_931,0
+932,2024-12-06 03:43:25,1402,932,Product_932,Clothing,185.38,Bank Transfer,Address_932,0
+933,2024-12-06 12:29:33,1047,933,Product_933,Clothing,695.7,PayPal,Address_933,0
+934,2024-12-06 21:15:41,1233,934,Product_934,Appliances,839.73,PayPal,Address_934,0
+935,2024-12-07 06:01:48,1305,935,Product_935,Electronics,945.17,Credit Card,Address_935,0
+936,2024-12-07 14:47:56,1526,936,Product_936,Clothing,686.42,Credit Card,Address_936,0
+937,2024-12-07 23:34:03,1143,937,Product_937,Books,502.2,Bank Transfer,Address_937,0
+938,2024-12-08 08:20:11,1415,938,Product_938,Books,621.67,Bank Transfer,Address_938,1
+939,2024-12-08 17:06:18,1513,939,Product_939,Appliances,870.22,PayPal,Address_939,0
+940,2024-12-09 01:52:26,1373,940,Product_940,Clothing,574.9,Bank Transfer,Address_940,0
+941,2024-12-09 10:38:34,1566,941,Product_941,Books,40.08,Bank Transfer,Address_941,0
+942,2024-12-09 19:24:41,1886,942,Product_942,Books,931.64,Credit Card,Address_942,0
+943,2024-12-10 04:10:49,1259,943,Product_943,Books,692.63,PayPal,Address_943,0
+944,2024-12-10 12:56:56,1656,944,Product_944,Appliances,679.75,PayPal,Address_944,0
+945,2024-12-10 21:43:04,1471,945,Product_945,Books,223.52,PayPal,Address_945,0
+946,2024-12-11 06:29:11,1953,946,Product_946,Clothing,662.3,Credit Card,Address_946,0
+947,2024-12-11 15:15:19,1971,947,Product_947,Electronics,399.93,Credit Card,Address_947,1
+948,2024-12-12 00:01:26,1012,948,Product_948,Appliances,654.72,PayPal,Address_948,0
+949,2024-12-12 08:47:34,1330,949,Product_949,Appliances,115.53,Credit Card,Address_949,0
+950,2024-12-12 17:33:42,1736,950,Product_950,Appliances,661.27,Bank Transfer,Address_950,0
+951,2024-12-13 02:19:49,1784,951,Product_951,Clothing,999.42,Credit Card,Address_951,0
+952,2024-12-13 11:05:57,1968,952,Product_952,Appliances,57.73,Credit Card,Address_952,0
+953,2024-12-13 19:52:04,1358,953,Product_953,Appliances,977.4,Bank Transfer,Address_953,0
+954,2024-12-14 04:38:12,1972,954,Product_954,Books,412.84,Credit Card,Address_954,0
+955,2024-12-14 13:24:19,1408,955,Product_955,Books,872.05,Credit Card,Address_955,0
+956,2024-12-14 22:10:27,1668,956,Product_956,Books,784.56,Bank Transfer,Address_956,0
+957,2024-12-15 06:56:35,1373,957,Product_957,Appliances,571.35,Credit Card,Address_957,0
+958,2024-12-15 15:42:42,1008,958,Product_958,Books,741.06,Credit Card,Address_958,1
+959,2024-12-16 00:28:50,1122,959,Product_959,Books,879.73,PayPal,Address_959,1
+960,2024-12-16 09:14:57,1348,960,Product_960,Books,410.1,Bank Transfer,Address_960,0
+961,2024-12-16 18:01:05,1676,961,Product_961,Appliances,333.76,PayPal,Address_961,0
+962,2024-12-17 02:47:12,1090,962,Product_962,Appliances,670.92,Credit Card,Address_962,0
+963,2024-12-17 11:33:20,1648,963,Product_963,Appliances,809.77,Credit Card,Address_963,0
+964,2024-12-17 20:19:28,1698,964,Product_964,Clothing,764.66,Bank Transfer,Address_964,0
+965,2024-12-18 05:05:35,1316,965,Product_965,Appliances,799.84,Credit Card,Address_965,0
+966,2024-12-18 13:51:43,1178,966,Product_966,Electronics,441.23,PayPal,Address_966,0
+967,2024-12-18 22:37:50,1540,967,Product_967,Clothing,819.66,PayPal,Address_967,0
+968,2024-12-19 07:23:58,1732,968,Product_968,Clothing,129.01,PayPal,Address_968,0
+969,2024-12-19 16:10:05,1869,969,Product_969,Electronics,549.04,Credit Card,Address_969,1
+970,2024-12-20 00:56:13,1041,970,Product_970,Appliances,15.7,Credit Card,Address_970,0
+971,2024-12-20 09:42:21,1740,971,Product_971,Electronics,331.34,Bank Transfer,Address_971,0
+972,2024-12-20 18:28:28,1704,972,Product_972,Clothing,372.8,Credit Card,Address_972,1
+973,2024-12-21 03:14:36,1923,973,Product_973,Books,402.21,Credit Card,Address_973,0
+974,2024-12-21 12:00:43,1502,974,Product_974,Books,698.51,Bank Transfer,Address_974,0
+975,2024-12-21 20:46:51,1959,975,Product_975,Clothing,394.67,PayPal,Address_975,0
+976,2024-12-22 05:32:58,1145,976,Product_976,Electronics,454.21,Bank Transfer,Address_976,0
+977,2024-12-22 14:19:06,1201,977,Product_977,Appliances,245.17,PayPal,Address_977,0
+978,2024-12-22 23:05:14,1929,978,Product_978,Books,379.52,Credit Card,Address_978,0
+979,2024-12-23 07:51:21,1724,979,Product_979,Clothing,235,Credit Card,Address_979,0
+980,2024-12-23 16:37:29,1461,980,Product_980,Appliances,82.46,Bank Transfer,Address_980,0
+981,2024-12-24 01:23:36,1732,981,Product_981,Appliances,607.41,PayPal,Address_981,0
+982,2024-12-24 10:09:44,1752,982,Product_982,Books,671.53,Credit Card,Address_982,0
+983,2024-12-24 18:55:51,1925,983,Product_983,Books,623.3,PayPal,Address_983,0
+984,2024-12-25 03:41:59,1909,984,Product_984,Books,468.86,PayPal,Address_984,0
+985,2024-12-25 12:28:06,1558,985,Product_985,Electronics,385.99,Credit Card,Address_985,1
+986,2024-12-25 21:14:14,1547,986,Product_986,Electronics,864.7,Credit Card,Address_986,0
+987,2024-12-26 06:00:22,1253,987,Product_987,Clothing,523.89,Bank Transfer,Address_987,0
+988,2024-12-26 14:46:29,1390,988,Product_988,Appliances,484.39,Bank Transfer,Address_988,0
+989,2024-12-26 23:32:37,1594,989,Product_989,Appliances,35.39,Credit Card,Address_989,0
+990,2024-12-27 08:18:44,1883,990,Product_990,Appliances,347.84,Bank Transfer,Address_990,1
+991,2024-12-27 17:04:52,1256,991,Product_991,Books,386.39,PayPal,Address_991,0
+992,2024-12-28 01:50:59,1709,992,Product_992,Books,404.83,Bank Transfer,Address_992,0
+993,2024-12-28 10:37:07,1815,993,Product_993,Clothing,584.37,Credit Card,Address_993,0
+994,2024-12-28 19:23:15,1921,994,Product_994,Electronics,538.27,PayPal,Address_994,0
+995,2024-12-29 04:09:22,1450,995,Product_995,Clothing,611.83,PayPal,Address_995,0
+996,2024-12-29 12:55:30,1010,996,Product_996,Clothing,767.23,Bank Transfer,Address_996,0
+997,2024-12-29 21:41:37,1824,997,Product_997,Books,814.86,Bank Transfer,Address_997,0
+998,2024-12-30 06:27:45,1798,998,Product_998,Appliances,720.94,PayPal,Address_998,0
+999,2024-12-30 15:13:52,1242,999,Product_999,Appliances,955.97,Credit Card,Address_999,0
+1000,2024-12-31 00:00:00,1251,1000,Product_1000,Clothing,28.05,Bank Transfer,Address_1000,0

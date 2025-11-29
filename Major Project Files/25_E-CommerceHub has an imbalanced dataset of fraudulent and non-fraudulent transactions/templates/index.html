@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>25_E-CommerceHub has an imbalanced dataset of fraudulent and non-fraudulent transactions</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>25_E-CommerceHub has an imbalanced dataset of fraudulent and non-fraudulent transactions</h1>
+        <form action="/predict" method="post">
+            <div class="form-group">
+                <label for="transaction_amount">Transaction Amount:</label><br>
+                <input type="number" id="transaction_amount" name="transaction_amount" required><br>
+            </div>
+            <div class="form-group">
+                <label for="product_category">Product Category:</label><br>
+                <input type="text" id="product_category" name="product_category" required><br>
+            </div>
+            <div class="form-group">
+                <label for="payment_method">Payment Method:</label><br>
+                <input type="text" id="payment_method" name="payment_method" required><br>
+            </div>
+            <div class="form-group">
+                <label for="customer_id">Customer ID:</label><br>
+                <input type="number" id="customer_id" name="customer_id" required><br>
+            </div>
+            <div class="form-group">
+                <label for="hour">Hour (24-hour format):</label><br>
+                <input type="number" id="hour" name="hour" min="0" max="23" required><br>
+            </div>
+            <button type="submit">Predict</button>
+        </form>
+
+        <!-- Display prediction result -->
+        <div class="prediction-result">
+            {% if prediction is defined %}
+                {% if prediction == 1 %}
+                    <p>The transaction is predicted to be fraudulent.</p>
+                {% else %}
+                    <p>The transaction is predicted to be not fraudulent.</p>
+                {% endif %}
+            {% endif %}
+            {% if prediction_error %}
+                <p class="error">{{ prediction_error }}</p>
+            {% endif %}
+        </div>
+    </div>
+</body>
+</html>
